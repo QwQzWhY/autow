@@ -1,11 +1,19 @@
 {
-  "generated_at": "2026-11-28T22:02:49+08:00",
+  "generated_at": "2026-11-28T22:56:56+08:00",
   "connected": true,
-  "total_received": 294,
+  "total_received": 295,
   "total_todos": 86,
-  "today_received": 14,
+  "today_received": 15,
   "today_todos": 5,
   "recent": [
+    {
+      "at": "2026-11-28T22:56:55+08:00",
+      "verdict": "ignored",
+      "verdict_label": "判断为无需行动",
+      "title": "",
+      "length": 66,
+      "nonce": ""
+    },
     {
       "at": "2026-11-28T22:02:49+08:00",
       "verdict": "dismissed",
@@ -76,14 +84,6 @@
       "verdict_label": "判断为无需行动",
       "title": "",
       "length": 69,
-      "nonce": ""
-    },
-    {
-      "at": "2026-11-28T14:46:26+08:00",
-      "verdict": "ignored",
-      "verdict_label": "判断为无需行动",
-      "title": "",
-      "length": 71,
       "nonce": ""
     }
   ]
