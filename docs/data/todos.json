@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-29T11:38:16+08:00",
+  "generated_at": "2026-11-29T21:07:00+08:00",
   "count": 132,
   "todos": [
     {
@@ -960,7 +960,7 @@
       "url": "https://news.lzu.edu.cn/info/1056/1193715.htm",
       "category": "学校通知",
       "published_at": "2026-11-23",
-      "status": "open"
+      "status": "done"
     },
     {
       "key": "lzu-ai:A063EPP0",
@@ -975,7 +975,7 @@
       "url": "https://ai.lzu.edu.cn/news/A063EPP0",
       "category": "通知公告",
       "published_at": "2026-11-20",
-      "status": "open"
+      "status": "done"
     },
     {
       "key": "lzu-xgb:341000.html",
@@ -990,7 +990,7 @@
       "url": "https://xgb.lzu.edu.cn/tongzhigonggao/sizhengjiaoyu/2026/1125/341000.html",
       "category": "思政通知",
       "published_at": "2026-11-25",
-      "status": "open"
+      "status": "done"
     },
     {
       "key": "lzu-xgb:340929.html",
@@ -1005,7 +1005,7 @@
       "url": "https://xgb.lzu.edu.cn/tongzhigonggao/sizhengjiaoyu/2026/1124/340929.html",
       "category": "思政通知",
       "published_at": "2026-11-24",
-      "status": "open"
+      "status": "done"
     },
     {
       "key": "qq:gmx01q60n",
@@ -1020,7 +1020,7 @@
       "url": "",
       "category": "QQ 群消息",
       "published_at": "2026-11-28",
-      "status": "open"
+      "status": "done"
     },
     {
       "key": "lzu-xgb:340274.html",
@@ -1140,7 +1140,7 @@
       "url": "",
       "category": "QQ 群消息",
       "published_at": "2026-11-28",
-      "status": "open"
+      "status": "done"
     },
     {
       "key": "qq:gmx047d98",
@@ -1155,7 +1155,7 @@
       "url": "",
       "category": "QQ 群消息",
       "published_at": "2026-11-28",
-      "status": "open"
+      "status": "done"
     },
     {
       "key": "qq:gmx044zzm",
@@ -1170,7 +1170,7 @@
       "url": "",
       "category": "QQ 群消息",
       "published_at": "2026-11-28",
-      "status": "open"
+      "status": "done"
     },
     {
       "key": "qq:gmx01ji7k",
@@ -1185,7 +1185,7 @@
       "url": "",
       "category": "QQ 群消息",
       "published_at": "2026-11-28",
-      "status": "open"
+      "status": "done"
     },
     {
       "key": "qq:gmwysmahv",
@@ -1200,7 +1200,7 @@
       "url": "",
       "category": "QQ 群消息",
       "published_at": "2026-11-27",
-      "status": "open"
+      "status": "done"
     },
     {
       "key": "qq:gmwydnhzl",
@@ -1215,7 +1215,7 @@
       "url": "",
       "category": "QQ 群消息",
       "published_at": "2026-11-27",
-      "status": "open"
+      "status": "done"
     },
     {
       "key": "qq:gmww3z11t",
@@ -1230,7 +1230,7 @@
       "url": "",
       "category": "QQ 群消息",
       "published_at": "2026-11-25",
-      "status": "open"
+      "status": "done"
     },
     {
       "key": "qq:gmwu2z4xb",
@@ -1245,7 +1245,7 @@
       "url": "",
       "category": "QQ 群消息",
       "published_at": "2026-11-24",
-      "status": "open"
+      "status": "done"
     },
     {
       "key": "qq:gmwt45pmk",
@@ -1260,7 +1260,7 @@
       "url": "",
       "category": "QQ 群消息",
       "published_at": "2026-11-23",
-      "status": "open"
+      "status": "done"
     },
     {
       "key": "qq:gmwswlf6n",
@@ -1275,7 +1275,7 @@
       "url": "",
       "category": "QQ 群消息",
       "published_at": "2026-11-23",
-      "status": "open"
+      "status": "done"
     },
     {
       "key": "qq:gmwqjvwj8",
