@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-30T23:20:43+08:00",
+  "generated_at": "2026-11-30T23:20:56+08:00",
   "connected": true,
   "total_received": 297,
   "total_todos": 88,
@@ -7,11 +7,11 @@
   "today_todos": 2,
   "recent": [
     {
-      "at": "2026-11-30T23:20:42+08:00",
+      "at": "2026-11-30T23:20:54+08:00",
       "verdict": "todo",
       "verdict_label": "已生成待办",
-      "title": "报名蓝桥杯并注意12月18日截止",
-      "length": 177,
+      "title": "报名蓝桥杯竞赛",
+      "length": 64,
       "nonce": ""
     },
     {
