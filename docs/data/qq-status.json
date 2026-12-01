@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-01T23:46:35+08:00",
+  "generated_at": "2026-12-01T23:46:48+08:00",
   "connected": true,
   "total_received": 299,
   "total_todos": 89,
@@ -7,11 +7,11 @@
   "today_todos": 1,
   "recent": [
     {
-      "at": "2026-12-01T23:46:34+08:00",
+      "at": "2026-12-01T23:46:47+08:00",
       "verdict": "todo",
       "verdict_label": "已生成待办",
-      "title": "报名蓝桥杯校赛电子赛",
-      "length": 129,
+      "title": "填写查寝签到并核对未签到记录",
+      "length": 105,
       "nonce": ""
     },
     {

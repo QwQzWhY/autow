@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-01T23:46:35+08:00",
+  "generated_at": "2026-12-01T23:46:48+08:00",
   "count": 135,
   "todos": [
     {
@@ -1143,13 +1143,13 @@
       "status": "done"
     },
     {
-      "key": "qq:gmx4tusze",
-      "title": "报名蓝桥杯校赛电子赛",
-      "detail": "蓝桥杯校赛电子赛报名补充通知，需按通知要求完成报名。通知被截断，全文要回群里看。",
+      "key": "qq:gmx4tut1x",
+      "title": "填写查寝签到并核对未签到记录",
+      "detail": "需完成查寝签到填写；同时核对11月未签到次数汇总，如有问题联系负责人消除记录。",
       "due_at": null,
       "priority": "normal",
       "needs_recommendation": false,
-      "content_hash": "975f0e169f367a85",
+      "content_hash": "dbd2419918e2f5c5",
       "source": "qq",
       "source_label": "QQ 群",
       "url": "",
