@@ -1,11 +1,19 @@
 {
-  "generated_at": "2026-12-02T09:38:39+08:00",
+  "generated_at": "2026-12-02T11:07:48+08:00",
   "connected": true,
-  "total_received": 299,
+  "total_received": 300,
   "total_todos": 89,
-  "today_received": 0,
+  "today_received": 1,
   "today_todos": 0,
   "recent": [
+    {
+      "at": "2026-12-02T11:07:47+08:00",
+      "verdict": "ignored",
+      "verdict_label": "判断为无需行动",
+      "title": "",
+      "length": 66,
+      "nonce": ""
+    },
     {
       "at": "2026-12-01T23:46:47+08:00",
       "verdict": "todo",
@@ -76,14 +84,6 @@
       "verdict_label": "判断为无需行动",
       "title": "",
       "length": 76,
-      "nonce": ""
-    },
-    {
-      "at": "2026-11-28T15:55:38+08:00",
-      "verdict": "todo",
-      "verdict_label": "已生成待办",
-      "title": "报名参加算法集训队选拔",
-      "length": 168,
       "nonce": ""
     }
   ]
