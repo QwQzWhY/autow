@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-03T00:16:39+08:00",
-  "count": 138,
+  "generated_at": "2026-12-03T00:19:16+08:00",
+  "count": 139,
   "todos": [
     {
       "key": "qq:gmv9k1bjq",
@@ -1186,6 +1186,21 @@
       "category": "资助通知",
       "published_at": "2026-10-23",
       "status": "done"
+    },
+    {
+      "key": "qq:gmx66h8be",
+      "title": "填写DB CAT评估项目报名表",
+      "detail": "字节跳动互动群发布DB CAT评估线下兼职L4项目招募，工作内容为对模型回复进行质量打分、偏好排序并撰写理由，工作时间为10:00-19:00，工作日出勤4-8小时，每周至少出勤3天。有意报名的同学需按链接中的要求填写项目报名表，通知未说明截止时间。",
+      "due_at": null,
+      "priority": "normal",
+      "needs_recommendation": false,
+      "content_hash": "8a19850805b597bb",
+      "source": "qq",
+      "source_label": "QQ 群",
+      "url": "",
+      "category": "QQ 群消息",
+      "published_at": "2026-12-03",
+      "status": "open"
     },
     {
       "key": "qq:gmx4tut1x",
