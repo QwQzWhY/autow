@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-03T00:14:56+08:00",
-  "count": 137,
+  "generated_at": "2026-12-03T00:15:29+08:00",
+  "count": 138,
   "todos": [
     {
       "key": "qq:gmv9k1bjq",
@@ -1095,6 +1095,21 @@
       "url": "https://jwc.lzu.edu.cn/tongzhigonggao/kaoshizhongxin/2026/1201/341278.html",
       "category": "考试中心",
       "published_at": "2026-12-01",
+      "status": "open"
+    },
+    {
+      "key": "qq:gmx66h8bg",
+      "title": "报名第18届蓝桥杯个人赛",
+      "detail": "第18届蓝桥杯个人赛报名中，参赛组别包括软件赛、电子赛、人工智能赛、鸿蒙应用开发专项赛。报名时间为2026年10月8日10:00至12月18日14:00，请及时完成报名。",
+      "due_at": "2026-12-18T14:00",
+      "priority": "normal",
+      "needs_recommendation": false,
+      "content_hash": "6f03f0bc10792512",
+      "source": "qq",
+      "source_label": "QQ 群",
+      "url": "",
+      "category": "QQ 群消息",
+      "published_at": "2026-12-03",
       "status": "open"
     },
     {
