@@ -1,11 +1,19 @@
 {
-  "generated_at": "2026-12-03T00:15:29+08:00",
+  "generated_at": "2026-12-03T00:16:39+08:00",
   "connected": true,
-  "total_received": 306,
+  "total_received": 307,
   "total_todos": 91,
-  "today_received": 6,
+  "today_received": 7,
   "today_todos": 2,
   "recent": [
+    {
+      "at": "2026-12-03T00:16:38+08:00",
+      "verdict": "ignored",
+      "verdict_label": "判断为无需行动",
+      "title": "",
+      "length": 93,
+      "nonce": ""
+    },
     {
       "at": "2026-12-03T00:15:27+08:00",
       "verdict": "todo",
@@ -76,14 +84,6 @@
       "verdict_label": "判断为无需行动",
       "title": "",
       "length": 279,
-      "nonce": ""
-    },
-    {
-      "at": "2026-11-30T23:20:42+08:00",
-      "verdict": "todo",
-      "verdict_label": "已生成待办",
-      "title": "报名蓝桥杯并注意12月18日截止",
-      "length": 177,
       "nonce": ""
     }
   ]
