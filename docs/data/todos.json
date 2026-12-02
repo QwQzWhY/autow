@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-01T23:46:48+08:00",
-  "count": 135,
+  "generated_at": "2026-12-02T09:38:39+08:00",
+  "count": 136,
   "todos": [
     {
       "key": "qq:gmv9k1bjq",
@@ -1080,6 +1080,21 @@
       "url": "",
       "category": "手动录入",
       "published_at": "2026-10-24",
+      "status": "open"
+    },
+    {
+      "key": "lzu-jwc:341278.html",
+      "title": "打印四六级准考证并按时参加考试",
+      "detail": "12月1日09:00起登录CET报名官网（cet-bm.neea.edu.cn）自行打印准考证；12月12日考试，四级08:20入场、六级14:20入场，需携带准考证、学生证（校园卡）和有效身份证件原件，并提前到准考证所示考场测试调频耳机（12月8-11日09:00-19:00）。",
+      "due_at": "2026-12-12T09:00",
+      "priority": "high",
+      "needs_recommendation": false,
+      "content_hash": "",
+      "source": "lzu-jwc",
+      "source_label": "教务处",
+      "url": "https://jwc.lzu.edu.cn/tongzhigonggao/kaoshizhongxin/2026/1201/341278.html",
+      "category": "考试中心",
+      "published_at": "2026-12-01",
       "status": "open"
     },
     {
