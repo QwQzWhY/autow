@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-03T23:42:44+08:00",
+  "generated_at": "2026-12-03T23:42:55+08:00",
   "count": 141,
   "todos": [
     {
@@ -1203,13 +1203,13 @@
       "status": "done"
     },
     {
-      "key": "qq:gmx7pzpmf",
-      "title": "报名参加CSP认证",
-      "detail": "群内发布CSP认证通知，报名及考试安排详见 https://www.cspro.org ，请及时查看并按要求报名。",
+      "key": "qq:gmx7pzpmi",
+      "title": "23:00后保持宿舍安静",
+      "detail": "临近考研，请23:00之后自觉保持安静，不大声喧哗打闹、轻声活动，共同维护安静的住宿环境。",
       "due_at": null,
       "priority": "normal",
       "needs_recommendation": false,
-      "content_hash": "a3f9a5b70e5ba4d0",
+      "content_hash": "fdac8a1705018d0a",
       "source": "qq",
       "source_label": "QQ 群",
       "url": "",

@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-03T23:42:44+08:00",
+  "generated_at": "2026-12-03T23:42:55+08:00",
   "connected": true,
   "total_received": 310,
   "total_todos": 93,
@@ -7,11 +7,11 @@
   "today_todos": 4,
   "recent": [
     {
-      "at": "2026-12-03T23:42:42+08:00",
+      "at": "2026-12-03T23:42:54+08:00",
       "verdict": "todo",
       "verdict_label": "已生成待办",
-      "title": "报名参加CSP认证",
-      "length": 257,
+      "title": "23:00后保持宿舍安静",
+      "length": 275,
       "nonce": ""
     },
     {
