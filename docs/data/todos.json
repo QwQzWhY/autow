@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-03T23:39:37+08:00",
-  "count": 140,
+  "generated_at": "2026-12-03T23:42:44+08:00",
+  "count": 141,
   "todos": [
     {
       "key": "qq:gmv9k1bjq",
@@ -1158,21 +1158,6 @@
       "status": "open"
     },
     {
-      "key": "qq:gmx75e63m",
-      "title": "在群里回复线上班会可参加时间",
-      "detail": "班主任今天要开线上班会，全体同学都要参加，时长约十分钟。需要在班级群里回复自己什么时候有时间，以便确定班会时间。",
-      "due_at": null,
-      "priority": "high",
-      "needs_recommendation": false,
-      "content_hash": "0c9de4702e9a99ee",
-      "source": "qq",
-      "source_label": "QQ 群",
-      "url": "",
-      "category": "QQ 群消息",
-      "published_at": "2026-12-03",
-      "status": "open"
-    },
-    {
       "key": "qq:gmwn9wokq",
       "title": "完成签到",
       "detail": "群里已发布签到，请尽快按要求完成签到。",
@@ -1216,6 +1201,21 @@
       "category": "资助通知",
       "published_at": "2026-10-23",
       "status": "done"
+    },
+    {
+      "key": "qq:gmx7pzpmf",
+      "title": "报名参加CSP认证",
+      "detail": "群内发布CSP认证通知，报名及考试安排详见 https://www.cspro.org ，请及时查看并按要求报名。",
+      "due_at": null,
+      "priority": "normal",
+      "needs_recommendation": false,
+      "content_hash": "a3f9a5b70e5ba4d0",
+      "source": "qq",
+      "source_label": "QQ 群",
+      "url": "",
+      "category": "QQ 群消息",
+      "published_at": "2026-12-03",
+      "status": "open"
     },
     {
       "key": "qq:gmx66h8be",
