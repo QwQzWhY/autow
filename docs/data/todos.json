@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-03T08:05:49+08:00",
-  "count": 140,
+  "generated_at": "2026-12-03T23:39:22+08:00",
+  "count": 141,
   "todos": [
     {
       "key": "qq:gmv9k1bjq",
@@ -1155,6 +1155,21 @@
       "url": "",
       "category": "QQ 群消息",
       "published_at": "2026-11-30",
+      "status": "open"
+    },
+    {
+      "key": "qq:gmx75e63m",
+      "title": "在群里回复线上班会可参加时间",
+      "detail": "班主任今天要开线上班会，全体同学都要参加，时长约十分钟。需要在班级群里回复自己什么时候有时间，以便确定班会时间。",
+      "due_at": null,
+      "priority": "high",
+      "needs_recommendation": false,
+      "content_hash": "0c9de4702e9a99ee",
+      "source": "qq",
+      "source_label": "QQ 群",
+      "url": "",
+      "category": "QQ 群消息",
+      "published_at": "2026-12-03",
       "status": "open"
     },
     {
