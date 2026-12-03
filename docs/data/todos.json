@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-03T00:19:16+08:00",
-  "count": 139,
+  "generated_at": "2026-12-03T08:05:49+08:00",
+  "count": 140,
   "todos": [
     {
       "key": "qq:gmv9k1bjq",
@@ -1080,6 +1080,21 @@
       "url": "",
       "category": "手动录入",
       "published_at": "2026-10-24",
+      "status": "open"
+    },
+    {
+      "key": "lzu-news:1197795.htm",
+      "title": "报名普物知识竞赛（非专业组）",
+      "detail": "全体本科生可参加，非专业组三人一队。12月8日12:00前扫码加入活动通知群，按群内要求填写问卷确认报名，再到梦空间报名。初赛12月10日14:30-16:30。",
+      "due_at": "2026-12-08T12:00",
+      "priority": "high",
+      "needs_recommendation": false,
+      "content_hash": "",
+      "source": "lzu-news",
+      "source_label": "学校通知",
+      "url": "https://news.lzu.edu.cn/info/1056/1197795.htm",
+      "category": "学校通知",
+      "published_at": "2026-12-02",
       "status": "open"
     },
     {
