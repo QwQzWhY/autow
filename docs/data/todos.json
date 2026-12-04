@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-03T23:42:55+08:00",
-  "count": 141,
+  "generated_at": "2026-12-04T09:01:09+08:00",
+  "count": 143,
   "todos": [
     {
       "key": "qq:gmv9k1bjq",
@@ -1083,6 +1083,21 @@
       "status": "open"
     },
     {
+      "key": "lzu-xgb:341372.html",
+      "title": "对优良学风班公示提异议",
+      "detail": "如对拟授予“优良学风班”称号的班级名单有异议，可在12月7日前实名向学生处反映，邮箱 xsjy@lzu.edu.cn，电话 0931-5337528。",
+      "due_at": "2026-12-07T23:59",
+      "priority": "normal",
+      "needs_recommendation": false,
+      "content_hash": "",
+      "source": "lzu-xgb",
+      "source_label": "学工部",
+      "url": "https://xgb.lzu.edu.cn/tongzhigonggao/sizhengjiaoyu/2026/1202/341372.html",
+      "category": "思政通知",
+      "published_at": "2026-12-02",
+      "status": "open"
+    },
+    {
       "key": "lzu-news:1197795.htm",
       "title": "报名普物知识竞赛（非专业组）",
       "detail": "全体本科生可参加，非专业组三人一队。12月8日12:00前扫码加入活动通知群，按群内要求填写问卷确认报名，再到梦空间报名。初赛12月10日14:30-16:30。",
@@ -1095,6 +1110,21 @@
       "url": "https://news.lzu.edu.cn/info/1056/1197795.htm",
       "category": "学校通知",
       "published_at": "2026-12-02",
+      "status": "open"
+    },
+    {
+      "key": "lzu-xgb:341444.html",
+      "title": "查看优秀学生奖学金公示名单",
+      "detail": "2026年优秀学生奖学金第一批拟获奖名单已公示，公示期为12月4日至12月10日。请查看附件确认本人是否在名单中，如有异议可在公示期内通过电话0931-5292745或邮箱sunr@lzu.edu.cn向孙老师反映。",
+      "due_at": "2026-12-10T23:59",
+      "priority": "normal",
+      "needs_recommendation": false,
+      "content_hash": "",
+      "source": "lzu-xgb",
+      "source_label": "学工部",
+      "url": "https://xgb.lzu.edu.cn/tongzhigonggao/zizhufuwu/2026/1203/341444.html",
+      "category": "资助通知",
+      "published_at": "2026-12-03",
       "status": "open"
     },
     {
