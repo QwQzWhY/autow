@@ -1,17 +1,17 @@
 {
-  "generated_at": "2026-12-06T23:22:07+08:00",
+  "generated_at": "2026-12-06T23:22:19+08:00",
   "connected": true,
   "total_received": 317,
-  "total_todos": 96,
+  "total_todos": 95,
   "today_received": 5,
-  "today_todos": 3,
+  "today_todos": 2,
   "recent": [
     {
-      "at": "2026-12-06T23:22:06+08:00",
-      "verdict": "todo",
-      "verdict_label": "已生成待办",
-      "title": "保持宿舍内务卫生，明天查寝",
-      "length": 102,
+      "at": "2026-12-06T23:22:18+08:00",
+      "verdict": "ignored",
+      "verdict_label": "判断为无需行动",
+      "title": "",
+      "length": 227,
       "nonce": ""
     },
     {
