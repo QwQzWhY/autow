@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-06T23:22:19+08:00",
+  "generated_at": "2026-12-07T05:17:20+08:00",
   "count": 145,
   "todos": [
     {
@@ -1096,21 +1096,6 @@
       "category": "QQ 群消息",
       "published_at": "2026-12-06",
       "status": "done"
-    },
-    {
-      "key": "qq:gmxbzoi4v",
-      "title": "保持宿舍内务卫生，明天查寝",
-      "detail": "学院反馈内务较差，明天将再次检查宿舍卫生，请提前整理好个人及宿舍内务。",
-      "due_at": "2026-12-07T23:59",
-      "priority": "high",
-      "needs_recommendation": false,
-      "content_hash": "9d867e7cd6d9c905",
-      "source": "qq",
-      "source_label": "QQ 群",
-      "url": "",
-      "category": "QQ 群消息",
-      "published_at": "2026-12-06",
-      "status": "open"
     },
     {
       "key": "lzu-xgb:341372.html",
