@@ -1,11 +1,19 @@
 {
-  "generated_at": "2026-12-06T17:40:56+08:00",
+  "generated_at": "2026-12-06T17:41:25+08:00",
   "connected": true,
-  "total_received": 314,
-  "total_todos": 93,
-  "today_received": 2,
-  "today_todos": 0,
+  "total_received": 315,
+  "total_todos": 94,
+  "today_received": 3,
+  "today_todos": 1,
   "recent": [
+    {
+      "at": "2026-12-06T17:41:24+08:00",
+      "verdict": "todo",
+      "verdict_label": "已生成待办",
+      "title": "整理宿舍内务迎接检查",
+      "length": 158,
+      "nonce": ""
+    },
     {
       "at": "2026-12-06T17:40:55+08:00",
       "verdict": "ignored",
@@ -76,14 +84,6 @@
       "verdict_label": "已生成待办",
       "title": "报名第18届蓝桥杯个人赛",
       "length": 151,
-      "nonce": ""
-    },
-    {
-      "at": "2026-12-03T00:14:56+08:00",
-      "verdict": "dismissed",
-      "verdict_label": "你在看板上删过这条，已跳过",
-      "title": "",
-      "length": 40,
       "nonce": ""
     }
   ]

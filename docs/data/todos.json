@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-06T17:40:56+08:00",
-  "count": 143,
+  "generated_at": "2026-12-06T17:41:25+08:00",
+  "count": 144,
   "todos": [
     {
       "key": "qq:gmv9k1bjq",
@@ -1080,6 +1080,21 @@
       "url": "",
       "category": "手动录入",
       "published_at": "2026-10-24",
+      "status": "open"
+    },
+    {
+      "key": "qq:gmxbniduq",
+      "title": "整理宿舍内务迎接检查",
+      "detail": "今晚七点后学院会派人检查宿舍，请在此之前整理好内务。",
+      "due_at": "2026-12-06T19:00",
+      "priority": "high",
+      "needs_recommendation": false,
+      "content_hash": "1d5a43645d4b5ae1",
+      "source": "qq",
+      "source_label": "QQ 群",
+      "url": "",
+      "category": "QQ 群消息",
+      "published_at": "2026-12-06",
       "status": "open"
     },
     {
