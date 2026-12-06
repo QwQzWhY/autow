@@ -1,11 +1,19 @@
 {
-  "generated_at": "2026-12-06T23:21:35+08:00",
+  "generated_at": "2026-12-06T23:22:07+08:00",
   "connected": true,
-  "total_received": 316,
-  "total_todos": 95,
-  "today_received": 4,
-  "today_todos": 2,
+  "total_received": 317,
+  "total_todos": 96,
+  "today_received": 5,
+  "today_todos": 3,
   "recent": [
+    {
+      "at": "2026-12-06T23:22:06+08:00",
+      "verdict": "todo",
+      "verdict_label": "已生成待办",
+      "title": "保持宿舍内务卫生，明天查寝",
+      "length": 102,
+      "nonce": ""
+    },
     {
       "at": "2026-12-06T23:21:35+08:00",
       "verdict": "todo",
@@ -76,14 +84,6 @@
       "verdict_label": "已生成待办",
       "title": "填写DB CAT评估项目报名表",
       "length": 361,
-      "nonce": ""
-    },
-    {
-      "at": "2026-12-03T00:16:38+08:00",
-      "verdict": "ignored",
-      "verdict_label": "判断为无需行动",
-      "title": "",
-      "length": 93,
       "nonce": ""
     }
   ]
