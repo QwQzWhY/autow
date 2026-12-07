@@ -1,11 +1,19 @@
 {
-  "generated_at": "2026-12-07T22:54:51+08:00",
+  "generated_at": "2026-12-08T07:12:45+08:00",
   "connected": true,
-  "total_received": 319,
-  "total_todos": 97,
-  "today_received": 2,
-  "today_todos": 2,
+  "total_received": 320,
+  "total_todos": 98,
+  "today_received": 1,
+  "today_todos": 1,
   "recent": [
+    {
+      "at": "2026-12-08T07:12:44+08:00",
+      "verdict": "todo",
+      "verdict_label": "已生成待办",
+      "title": "离开宿舍时断开所有电器电源",
+      "length": 288,
+      "nonce": ""
+    },
     {
       "at": "2026-12-07T19:46:16+08:00",
       "verdict": "todo",
@@ -76,14 +84,6 @@
       "verdict_label": "判断为无需行动",
       "title": "",
       "length": 90,
-      "nonce": ""
-    },
-    {
-      "at": "2026-12-03T23:42:54+08:00",
-      "verdict": "todo",
-      "verdict_label": "已生成待办",
-      "title": "23:00后保持宿舍安静",
-      "length": 275,
       "nonce": ""
     }
   ]
