@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-07T19:46:07+08:00",
-  "count": 146,
+  "generated_at": "2026-12-07T19:46:17+08:00",
+  "count": 147,
   "todos": [
     {
       "key": "qq:gmv9k1bjq",
@@ -1216,6 +1216,21 @@
       "category": "QQ 群消息",
       "published_at": "2026-11-30",
       "status": "done"
+    },
+    {
+      "key": "qq:gmxd7amiz",
+      "title": "整理宿舍桌面迎接查寝",
+      "detail": "辅导员正在查宿舍，桌面杂乱也不合格，请尽快整理好个人桌面和宿舍卫生。",
+      "due_at": null,
+      "priority": "high",
+      "needs_recommendation": false,
+      "content_hash": "c3cd9cd1eafcef72",
+      "source": "qq",
+      "source_label": "QQ 群",
+      "url": "",
+      "category": "QQ 群消息",
+      "published_at": "2026-12-07",
+      "status": "open"
     },
     {
       "key": "qq:gmxbsxpbd",
