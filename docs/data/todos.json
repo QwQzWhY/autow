@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-07T19:42:34+08:00",
-  "count": 145,
+  "generated_at": "2026-12-07T19:42:47+08:00",
+  "count": 146,
   "todos": [
     {
       "key": "qq:gmv9k1bjq",
@@ -1126,6 +1126,21 @@
       "category": "学校通知",
       "published_at": "2026-12-02",
       "status": "done"
+    },
+    {
+      "key": "qq:gmxcqavyd",
+      "title": "整理宿舍卫生迎接学校检查",
+      "detail": "明天下午学校将组织各学院交叉检查宿舍，覆盖所有宿舍楼并精确到具体床位，请做好宿舍卫生和安全检查；今晚学院还会复查昨天不符合要求的宿舍。",
+      "due_at": "2026-12-08T18:00",
+      "priority": "high",
+      "needs_recommendation": false,
+      "content_hash": "7c8ec4dcdfb27d5f",
+      "source": "qq",
+      "source_label": "QQ 群",
+      "url": "",
+      "category": "QQ 群消息",
+      "published_at": "2026-12-07",
+      "status": "open"
     },
     {
       "key": "lzu-xgb:341444.html",

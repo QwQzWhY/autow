@@ -1,17 +1,17 @@
 {
-  "generated_at": "2026-12-07T19:42:34+08:00",
+  "generated_at": "2026-12-07T19:42:47+08:00",
   "connected": true,
   "total_received": 318,
-  "total_todos": 95,
+  "total_todos": 96,
   "today_received": 1,
-  "today_todos": 0,
+  "today_todos": 1,
   "recent": [
     {
-      "at": "2026-12-07T19:42:33+08:00",
-      "verdict": "ignored",
-      "verdict_label": "判断为无需行动",
-      "title": "",
-      "length": 320,
+      "at": "2026-12-07T19:42:46+08:00",
+      "verdict": "todo",
+      "verdict_label": "已生成待办",
+      "title": "整理宿舍卫生迎接学校检查",
+      "length": 125,
       "nonce": ""
     },
     {
