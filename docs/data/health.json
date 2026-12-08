@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08T07:12:56+08:00",
+  "generated_at": "2026-12-08T12:08:29+08:00",
   "extractor": {
     "configured": true,
     "mode": "live",
@@ -7,18 +7,17 @@
     "base_url_host": "api.deepseek.com",
     "probe": {
       "ok": false,
-      "error": "JSONDecodeError: Expecting value: line 1 column 7 (char 6)",
-      "carried_over": true
+      "error": "JSONDecodeError: Expecting value: line 1 column 7 (char 6)"
     },
-    "attempts": 1,
+    "attempts": 0,
     "failures": 0,
     "config_error": null,
     "ok": false,
     "last_error": "",
     "tokens": {
       "calls": 1,
-      "prompt": 676,
-      "completion": 37
+      "prompt": 42,
+      "completion": 12
     }
   },
   "sources": {
@@ -30,7 +29,7 @@
     },
     "lzu-jwc": {
       "listed": 53,
-      "ok": 1,
+      "ok": 0,
       "failed": 1,
       "error": ""
     },
@@ -42,7 +41,7 @@
     },
     "lzu-news": {
       "listed": 20,
-      "ok": 1,
+      "ok": 0,
       "failed": 5,
       "error": ""
     }
