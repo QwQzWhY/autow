@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-09T00:10:40+08:00",
+  "generated_at": "2026-12-09T00:11:02+08:00",
   "connected": true,
   "total_received": 322,
   "total_todos": 97,
@@ -7,11 +7,11 @@
   "today_todos": 0,
   "recent": [
     {
-      "at": "2026-12-09T00:10:40+08:00",
+      "at": "2026-12-09T00:11:01+08:00",
       "verdict": "ignored",
       "verdict_label": "判断为无需行动",
       "title": "",
-      "length": 78,
+      "length": 66,
       "nonce": ""
     },
     {
