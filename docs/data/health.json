@@ -1,24 +1,22 @@
 {
-  "generated_at": "2026-12-09T00:11:02+08:00",
+  "generated_at": "2026-12-09T00:24:04+08:00",
   "extractor": {
     "configured": true,
     "mode": "live",
     "model": "deepseek-chat",
     "base_url_host": "api.deepseek.com",
     "probe": {
-      "ok": false,
-      "error": "JSONDecodeError: Expecting value: line 1 column 7 (char 6)",
-      "carried_over": true
+      "ok": true
     },
-    "attempts": 1,
+    "attempts": 0,
     "failures": 0,
     "config_error": null,
-    "ok": false,
+    "ok": true,
     "last_error": "",
     "tokens": {
       "calls": 1,
-      "prompt": 638,
-      "completion": 37
+      "prompt": 42,
+      "completion": 6
     }
   },
   "sources": {
@@ -35,10 +33,10 @@
       "error": ""
     },
     "lzu-xgb": {
-      "listed": 45,
+      "listed": 0,
       "ok": 0,
-      "failed": 2,
-      "error": ""
+      "failed": 0,
+      "error": "RuntimeError: 资助通知: URLError: <urlopen error [Errno 104] Connection reset by peer>；国防教育: URLError: <urlopen error [Errno 104] Connection reset by peer>；思政通知: UR"
     },
     "lzu-news": {
       "listed": 20,
