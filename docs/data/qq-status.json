@@ -1,11 +1,19 @@
 {
-  "generated_at": "2026-12-10T00:10:00+08:00",
+  "generated_at": "2026-12-10T07:55:34+08:00",
   "connected": true,
-  "total_received": 323,
-  "total_todos": 98,
-  "today_received": 0,
-  "today_todos": 0,
+  "total_received": 324,
+  "total_todos": 99,
+  "today_received": 1,
+  "today_todos": 1,
   "recent": [
+    {
+      "at": "2026-12-10T07:55:33+08:00",
+      "verdict": "todo",
+      "verdict_label": "已生成待办",
+      "title": "填写查寝签到",
+      "length": 100,
+      "nonce": ""
+    },
     {
       "at": "2026-12-09T16:53:22+08:00",
       "verdict": "todo",
@@ -76,14 +84,6 @@
       "verdict_label": "已生成待办",
       "title": "整理宿舍内务迎接检查",
       "length": 158,
-      "nonce": ""
-    },
-    {
-      "at": "2026-12-06T17:40:55+08:00",
-      "verdict": "ignored",
-      "verdict_label": "判断为无需行动",
-      "title": "",
-      "length": 66,
       "nonce": ""
     }
   ]

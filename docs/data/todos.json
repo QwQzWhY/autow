@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-10T00:10:00+08:00",
-  "count": 148,
+  "generated_at": "2026-12-10T07:55:34+08:00",
+  "count": 149,
   "todos": [
     {
       "key": "qq:gmv9k1bjq",
@@ -1306,6 +1306,21 @@
       "category": "资助通知",
       "published_at": "2026-10-23",
       "status": "done"
+    },
+    {
+      "key": "qq:gmxgf2f07",
+      "title": "填写查寝签到",
+      "detail": "在群内填写查寝签到。",
+      "due_at": null,
+      "priority": "normal",
+      "needs_recommendation": false,
+      "content_hash": "73e604be97d5b60a",
+      "source": "qq",
+      "source_label": "QQ 群",
+      "url": "",
+      "category": "QQ 群消息",
+      "published_at": "2026-12-10",
+      "status": "open"
     },
     {
       "key": "qq:gmx7pzpmi",
