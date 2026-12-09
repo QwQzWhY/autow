@@ -1,11 +1,19 @@
 {
-  "generated_at": "2026-12-09T10:24:57+08:00",
+  "generated_at": "2026-12-09T16:53:13+08:00",
   "connected": true,
-  "total_received": 322,
+  "total_received": 323,
   "total_todos": 97,
-  "today_received": 2,
+  "today_received": 3,
   "today_todos": 0,
   "recent": [
+    {
+      "at": "2026-12-09T16:53:12+08:00",
+      "verdict": "ignored",
+      "verdict_label": "判断为无需行动",
+      "title": "",
+      "length": 291,
+      "nonce": ""
+    },
     {
       "at": "2026-12-09T00:11:01+08:00",
       "verdict": "ignored",
@@ -76,14 +84,6 @@
       "verdict_label": "判断为无需行动",
       "title": "",
       "length": 66,
-      "nonce": ""
-    },
-    {
-      "at": "2026-12-06T01:12:33+08:00",
-      "verdict": "dismissed",
-      "verdict_label": "你在看板上删过这条，已跳过",
-      "title": "",
-      "length": 40,
       "nonce": ""
     }
   ]
