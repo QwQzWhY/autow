@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-09T16:53:13+08:00",
-  "count": 147,
+  "generated_at": "2026-12-09T16:53:24+08:00",
+  "count": 148,
   "todos": [
     {
       "key": "qq:gmv9k1bjq",
@@ -1216,6 +1216,21 @@
       "category": "QQ 群消息",
       "published_at": "2026-11-30",
       "status": "done"
+    },
+    {
+      "key": "qq:gmxfvw3cu",
+      "title": "参加算法竞赛队选拔并安装OMS",
+      "detail": "选拔赛需自带电脑，并提前在自己的电脑上安装 OMS 监考系统。通知被截断，全文要回群里看。",
+      "due_at": null,
+      "priority": "high",
+      "needs_recommendation": false,
+      "content_hash": "21c983675165123e",
+      "source": "qq",
+      "source_label": "QQ 群",
+      "url": "",
+      "category": "QQ 群消息",
+      "published_at": "2026-12-09",
+      "status": "open"
     },
     {
       "key": "qq:gmxd7amiz",
