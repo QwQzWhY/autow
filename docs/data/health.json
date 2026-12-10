@@ -1,23 +1,22 @@
 {
-  "generated_at": "2026-12-10T07:55:46+08:00",
+  "generated_at": "2026-12-10T14:41:58+08:00",
   "extractor": {
     "configured": true,
     "mode": "live",
     "model": "deepseek-chat",
     "base_url_host": "api.deepseek.com",
     "probe": {
-      "ok": true,
-      "carried_over": true
+      "ok": true
     },
-    "attempts": 1,
+    "attempts": 2,
     "failures": 0,
     "config_error": null,
     "ok": true,
     "last_error": "",
     "tokens": {
-      "calls": 1,
-      "prompt": 715,
-      "completion": 37
+      "calls": 3,
+      "prompt": 2984,
+      "completion": 80
     }
   },
   "sources": {
@@ -41,8 +40,8 @@
     },
     "lzu-news": {
       "listed": 20,
-      "ok": 0,
-      "failed": 5,
+      "ok": 2,
+      "failed": 6,
       "error": ""
     }
   }
