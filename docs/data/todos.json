@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-11T16:17:23+08:00",
-  "count": 151,
+  "generated_at": "2026-12-11T18:23:03+08:00",
+  "count": 152,
   "todos": [
     {
       "key": "qq:gmv9k1bjq",
@@ -1323,13 +1323,13 @@
       "status": "done"
     },
     {
-      "key": "qq:gmxippm6q",
-      "title": "查看教务系统期末考试安排",
-      "detail": "本学期期末考试安排已在教务系统发布，请及时登录教务系统查看，做好考试准备。",
+      "key": "qq:gmxiu7m64",
+      "title": "填写blender复杂标注项目报名表",
+      "detail": "线上兼职项目，需按规则文档完成caption和七维评价，薪资约30-40元/h，数据量充足时每天至少作业4小时。感兴趣的同学请填写项目报名表并扫码进群，报名链接见群内通知。",
       "due_at": null,
       "priority": "normal",
       "needs_recommendation": false,
-      "content_hash": "4ae88b7348079a80",
+      "content_hash": "32e4c542a575e28f",
       "source": "qq",
       "source_label": "QQ 群",
       "url": "",
