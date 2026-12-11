@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-11T15:49:05+08:00",
-  "count": 150,
+  "generated_at": "2026-12-11T16:16:51+08:00",
+  "count": 151,
   "todos": [
     {
       "key": "qq:gmv9k1bjq",
@@ -1321,6 +1321,21 @@
       "category": "资助通知",
       "published_at": "2026-10-23",
       "status": "done"
+    },
+    {
+      "key": "qq:gmxippb6s",
+      "title": "查看教务系统期末考试安排",
+      "detail": "本学期期末考试安排已在教务系统发布，请及时登录查看并做好考试准备。",
+      "due_at": null,
+      "priority": "normal",
+      "needs_recommendation": false,
+      "content_hash": "eb7fe6491827703b",
+      "source": "qq",
+      "source_label": "QQ 群",
+      "url": "",
+      "category": "QQ 群消息",
+      "published_at": "2026-12-11",
+      "status": "open"
     },
     {
       "key": "qq:gmxiopm4u",
