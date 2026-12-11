@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-11T22:00:47+08:00",
-  "count": 152,
+  "generated_at": "2026-12-11T22:09:38+08:00",
+  "count": 153,
   "todos": [
     {
       "key": "qq:gmv9k1bjq",
@@ -1140,7 +1140,7 @@
       "url": "",
       "category": "QQ 群消息",
       "published_at": "2026-12-07",
-      "status": "open"
+      "status": "done"
     },
     {
       "key": "lzu-xgb:341444.html",
@@ -1216,6 +1216,21 @@
       "category": "QQ 群消息",
       "published_at": "2026-11-30",
       "status": "done"
+    },
+    {
+      "key": "lzu-jwc:341714.html",
+      "title": "查看大学英语期末考试场次并备考",
+      "detail": "2026级本科生大学英语类课程期末考试于2027年1月9日—10日在榆中校区天山堂C区机房进行，具体场次、地点见附件。请自备普通插孔型耳机，携带校园卡或身份证，开考15分钟后不得入场。",
+      "due_at": "2027-01-09T08:30",
+      "priority": "high",
+      "needs_recommendation": false,
+      "content_hash": "",
+      "source": "lzu-jwc",
+      "source_label": "教务处",
+      "url": "https://jwc.lzu.edu.cn/tongzhigonggao/jxyxygl/2026/1211/341714.html",
+      "category": "教学运行与管理",
+      "published_at": "2026-12-11",
+      "status": "open"
     },
     {
       "key": "qq:gmxikcfpi",
