@@ -1,17 +1,17 @@
 {
-  "generated_at": "2026-12-11T16:17:04+08:00",
+  "generated_at": "2026-12-11T16:17:23+08:00",
   "connected": true,
   "total_received": 331,
-  "total_todos": 102,
+  "total_todos": 101,
   "today_received": 7,
-  "today_todos": 4,
+  "today_todos": 3,
   "recent": [
     {
-      "at": "2026-12-11T16:17:03+08:00",
-      "verdict": "todo",
-      "verdict_label": "已生成待办",
+      "at": "2026-12-11T16:17:22+08:00",
+      "verdict": "duplicate",
+      "verdict_label": "重复消息，已忽略",
       "title": "查看教务系统期末考试安排",
-      "length": 149,
+      "length": 81,
       "nonce": ""
     },
     {
