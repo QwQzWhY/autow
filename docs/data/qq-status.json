@@ -1,11 +1,19 @@
 {
-  "generated_at": "2026-12-11T18:23:03+08:00",
+  "generated_at": "2026-12-11T22:00:47+08:00",
   "connected": true,
-  "total_received": 332,
+  "total_received": 333,
   "total_todos": 102,
-  "today_received": 8,
+  "today_received": 9,
   "today_todos": 4,
   "recent": [
+    {
+      "at": "2026-12-11T22:00:47+08:00",
+      "verdict": "dismissed",
+      "verdict_label": "你在看板上删过这条，已跳过",
+      "title": "",
+      "length": 40,
+      "nonce": ""
+    },
     {
       "at": "2026-12-11T18:23:02+08:00",
       "verdict": "todo",
@@ -76,14 +84,6 @@
       "verdict_label": "判断为无需行动",
       "title": "",
       "length": 200,
-      "nonce": ""
-    },
-    {
-      "at": "2026-12-09T16:53:22+08:00",
-      "verdict": "todo",
-      "verdict_label": "已生成待办",
-      "title": "参加算法竞赛队选拔并安装OMS",
-      "length": 63,
       "nonce": ""
     }
   ]
