@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-11T15:44:15+08:00",
-  "count": 149,
+  "generated_at": "2026-12-11T15:49:05+08:00",
+  "count": 150,
   "todos": [
     {
       "key": "qq:gmv9k1bjq",
@@ -1321,6 +1321,21 @@
       "category": "资助通知",
       "published_at": "2026-10-23",
       "status": "done"
+    },
+    {
+      "key": "qq:gmxiopm4u",
+      "title": "入选集训队者添加负责人QQ",
+      "detail": "集训队选拔入选名单已公示，名单上的同学需添加负责人QQ，以便后续联系。",
+      "due_at": null,
+      "priority": "normal",
+      "needs_recommendation": false,
+      "content_hash": "60c0f6c73caf3ee4",
+      "source": "qq",
+      "source_label": "QQ 群",
+      "url": "",
+      "category": "QQ 群消息",
+      "published_at": "2026-12-11",
+      "status": "open"
     },
     {
       "key": "qq:gmx7pzpmi",
