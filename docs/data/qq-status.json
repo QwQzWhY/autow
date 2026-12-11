@@ -1,11 +1,19 @@
 {
-  "generated_at": "2026-12-11T07:54:16+08:00",
+  "generated_at": "2026-12-11T13:50:07+08:00",
   "connected": true,
-  "total_received": 326,
-  "total_todos": 98,
-  "today_received": 2,
-  "today_todos": 0,
+  "total_received": 327,
+  "total_todos": 99,
+  "today_received": 3,
+  "today_todos": 1,
   "recent": [
+    {
+      "at": "2026-12-11T13:50:06+08:00",
+      "verdict": "todo",
+      "verdict_label": "已生成待办",
+      "title": "参加本周六晚八点的社团周训",
+      "length": 131,
+      "nonce": ""
+    },
     {
       "at": "2026-12-11T01:34:46+08:00",
       "verdict": "ignored",
@@ -76,14 +84,6 @@
       "verdict_label": "已生成待办",
       "title": "整理宿舍卫生迎接学校检查",
       "length": 125,
-      "nonce": ""
-    },
-    {
-      "at": "2026-12-06T23:22:18+08:00",
-      "verdict": "ignored",
-      "verdict_label": "判断为无需行动",
-      "title": "",
-      "length": 227,
       "nonce": ""
     }
   ]
