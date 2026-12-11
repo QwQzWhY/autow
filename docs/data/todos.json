@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11T13:50:20+08:00",
+  "generated_at": "2026-12-11T15:44:15+08:00",
   "count": 149,
   "todos": [
     {
@@ -1170,21 +1170,6 @@
       "url": "https://jwc.lzu.edu.cn/tongzhigonggao/kaoshizhongxin/2026/1201/341278.html",
       "category": "考试中心",
       "published_at": "2026-12-01",
-      "status": "open"
-    },
-    {
-      "key": "qq:gmxikcfp2",
-      "title": "参加本周六晚八点的社团周训",
-      "detail": "社团周训调整至本周六晚上八点进行；下周周六、周日还将安排两次线下周训，分别进行专题培训。",
-      "due_at": "2026-12-12T20:00",
-      "priority": "high",
-      "needs_recommendation": false,
-      "content_hash": "aaddcffd069db2f1",
-      "source": "qq",
-      "source_label": "QQ 群",
-      "url": "",
-      "category": "QQ 群消息",
-      "published_at": "2026-12-11",
       "status": "open"
     },
     {
