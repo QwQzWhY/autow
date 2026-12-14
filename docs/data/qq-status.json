@@ -1,11 +1,19 @@
 {
-  "generated_at": "2026-12-14T15:55:12+08:00",
+  "generated_at": "2026-12-14T15:55:46+08:00",
   "connected": true,
-  "total_received": 336,
-  "total_todos": 103,
-  "today_received": 1,
-  "today_todos": 1,
+  "total_received": 337,
+  "total_todos": 104,
+  "today_received": 2,
+  "today_todos": 2,
   "recent": [
+    {
+      "at": "2026-12-14T15:55:45+08:00",
+      "verdict": "todo",
+      "verdict_label": "已生成待办",
+      "title": "私信报备地震受灾情况",
+      "length": 91,
+      "nonce": ""
+    },
     {
       "at": "2026-12-14T15:55:11+08:00",
       "verdict": "todo",
@@ -76,14 +84,6 @@
       "verdict_label": "判断为无需行动",
       "title": "",
       "length": 63,
-      "nonce": ""
-    },
-    {
-      "at": "2026-12-11T13:50:18+08:00",
-      "verdict": "todo",
-      "verdict_label": "已生成待办",
-      "title": "查看四六级及大学英语期末考试安排",
-      "length": 483,
       "nonce": ""
     }
   ]
