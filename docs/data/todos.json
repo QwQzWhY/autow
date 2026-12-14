@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-14T15:55:01+08:00",
-  "count": 153,
+  "generated_at": "2026-12-14T15:55:12+08:00",
+  "count": 154,
   "todos": [
     {
       "key": "qq:gmv9k1bjq",
@@ -1336,6 +1336,21 @@
       "category": "资助通知",
       "published_at": "2026-10-23",
       "status": "done"
+    },
+    {
+      "key": "qq:gmxlz4ul1",
+      "title": "23点后保持宿舍安静",
+      "detail": "临近考研，23:00之后请自觉保持安静，不大声喧哗打闹，轻声活动，共同维护安静的住宿环境。",
+      "due_at": null,
+      "priority": "normal",
+      "needs_recommendation": false,
+      "content_hash": "049db7469c624105",
+      "source": "qq",
+      "source_label": "QQ 群",
+      "url": "",
+      "category": "QQ 群消息",
+      "published_at": "2026-12-14",
+      "status": "open"
     },
     {
       "key": "qq:gmxiu7m64",
