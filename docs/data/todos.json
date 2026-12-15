@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-15T06:07:39+08:00",
-  "count": 154,
+  "generated_at": "2026-12-15T19:05:56+08:00",
+  "count": 155,
   "todos": [
     {
       "key": "qq:gmv9k1bjq",
@@ -1170,6 +1170,21 @@
       "url": "https://jwc.lzu.edu.cn/tongzhigonggao/kaoshizhongxin/2026/1201/341278.html",
       "category": "考试中心",
       "published_at": "2026-12-01",
+      "status": "open"
+    },
+    {
+      "key": "qq:gmxoi4k3n",
+      "title": "参加周四下午年级大会",
+      "detail": "本周四（12月17日）14:20在宏远楼一楼报告厅参加本学年最后一次年级大会，时长约30分钟，会后有24级硕士经验分享（可获第二课堂思想成长类积分）。会议组织签到签退，无法参加需提前报给班长统一请假。",
+      "due_at": "2026-12-17T14:20",
+      "priority": "high",
+      "needs_recommendation": false,
+      "content_hash": "4ec34ba0bfeb29b1",
+      "source": "qq",
+      "source_label": "QQ 群",
+      "url": "",
+      "category": "QQ 群消息",
+      "published_at": "2026-12-15",
       "status": "open"
     },
     {
