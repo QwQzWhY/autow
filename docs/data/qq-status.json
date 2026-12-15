@@ -1,17 +1,17 @@
 {
-  "generated_at": "2026-12-15T19:05:56+08:00",
+  "generated_at": "2026-12-15T19:06:08+08:00",
   "connected": true,
   "total_received": 340,
-  "total_todos": 104,
+  "total_todos": 103,
   "today_received": 3,
-  "today_todos": 1,
+  "today_todos": 0,
   "recent": [
     {
-      "at": "2026-12-15T19:05:55+08:00",
-      "verdict": "todo",
-      "verdict_label": "已生成待办",
-      "title": "参加周四下午年级大会",
-      "length": 181,
+      "at": "2026-12-15T19:06:07+08:00",
+      "verdict": "ignored",
+      "verdict_label": "判断为无需行动",
+      "title": "",
+      "length": 70,
       "nonce": ""
     },
     {
