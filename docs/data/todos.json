@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-16T15:59:40+08:00",
-  "count": 156,
+  "generated_at": "2026-12-16T17:05:02+08:00",
+  "count": 157,
   "todos": [
     {
       "key": "qq:gmv9k1bjq",
@@ -1185,6 +1185,21 @@
       "url": "",
       "category": "QQ 群消息",
       "published_at": "2026-12-15",
+      "status": "open"
+    },
+    {
+      "key": "qq:gmxpwjpqr",
+      "title": "参加26级迎新会",
+      "detail": "12月17日（明天）下午2点半在陇山堂B216参加26级迎新会，会上安排27年部分事务。25、26级同学须全体参会，不能参会请提前告知；23、24级同学根据个人情况参加。",
+      "due_at": "2026-12-17T14:30",
+      "priority": "high",
+      "needs_recommendation": false,
+      "content_hash": "c307ab7cd0c503a3",
+      "source": "qq",
+      "source_label": "QQ 群",
+      "url": "",
+      "category": "QQ 群消息",
+      "published_at": "2026-12-16",
       "status": "open"
     },
     {
