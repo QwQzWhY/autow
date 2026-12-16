@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T13:43:28+08:00",
+  "generated_at": "2026-12-16T15:59:40+08:00",
   "connected": true,
   "total_received": 343,
   "total_todos": 105,
@@ -19,7 +19,7 @@
       "verdict": "dismissed",
       "verdict_label": "你在看板上删过这条，已跳过",
       "title": "",
-      "length": 120,
+      "length": 40,
       "nonce": ""
     },
     {
