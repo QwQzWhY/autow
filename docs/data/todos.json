@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-16T13:43:12+08:00",
-  "count": 155,
+  "generated_at": "2026-12-16T13:43:28+08:00",
+  "count": 156,
   "todos": [
     {
       "key": "qq:gmv9k1bjq",
@@ -1351,6 +1351,21 @@
       "category": "资助通知",
       "published_at": "2026-10-23",
       "status": "done"
+    },
+    {
+      "key": "qq:gmxppeum0",
+      "title": "确认公共数学答疑课调整后的时间地点",
+      "detail": "本周五晚的公共数学答疑课程（任选课）因全国硕士研究生招生考试工作要求调整，具体调整后的时间地点见群内图片通知，请及时查看。",
+      "due_at": null,
+      "priority": "normal",
+      "needs_recommendation": false,
+      "content_hash": "5bba66798df5b82b",
+      "source": "qq",
+      "source_label": "QQ 群",
+      "url": "",
+      "category": "QQ 群消息",
+      "published_at": "2026-12-16",
+      "status": "open"
     },
     {
       "key": "qq:gmxlz4ul1",
