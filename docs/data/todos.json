@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T18:59:16+08:00",
+  "generated_at": "2026-12-17T22:07:51+08:00",
   "count": 161,
   "todos": [
     {
@@ -1411,21 +1411,6 @@
       "category": "资助通知",
       "published_at": "2026-10-23",
       "status": "done"
-    },
-    {
-      "key": "qq:gmxrfzrec",
-      "title": "按需领取华为代金券",
-      "detail": "群内发布了华为代金券邀请链接，有需要的同学可点击链接加入领取，无明确截止时间。",
-      "due_at": null,
-      "priority": "low",
-      "needs_recommendation": false,
-      "content_hash": "19a4bf27aae6d99e",
-      "source": "qq",
-      "source_label": "QQ 群",
-      "url": "",
-      "category": "QQ 群消息",
-      "published_at": "2026-12-17",
-      "status": "open"
     },
     {
       "key": "qq:gmxr4bqtm",
