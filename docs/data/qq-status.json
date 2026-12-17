@@ -1,11 +1,19 @@
 {
-  "generated_at": "2026-12-17T13:28:17+08:00",
+  "generated_at": "2026-12-17T13:28:38+08:00",
   "connected": true,
-  "total_received": 346,
-  "total_todos": 107,
-  "today_received": 2,
-  "today_todos": 1,
+  "total_received": 347,
+  "total_todos": 108,
+  "today_received": 3,
+  "today_todos": 2,
   "recent": [
+    {
+      "at": "2026-12-17T13:28:37+08:00",
+      "verdict": "todo",
+      "verdict_label": "已生成待办",
+      "title": "填写查寝签到",
+      "length": 233,
+      "nonce": ""
+    },
     {
       "at": "2026-12-17T13:28:15+08:00",
       "verdict": "ignored",
@@ -76,14 +84,6 @@
       "verdict_label": "判断为无需行动",
       "title": "",
       "length": 225,
-      "nonce": ""
-    },
-    {
-      "at": "2026-12-14T15:55:55+08:00",
-      "verdict": "ignored",
-      "verdict_label": "判断为无需行动",
-      "title": "",
-      "length": 478,
       "nonce": ""
     }
   ]
