@@ -1,11 +1,19 @@
 {
-  "generated_at": "2026-12-17T13:27:34+08:00",
+  "generated_at": "2026-12-17T13:28:05+08:00",
   "connected": true,
-  "total_received": 345,
-  "total_todos": 107,
-  "today_received": 1,
-  "today_todos": 1,
+  "total_received": 346,
+  "total_todos": 108,
+  "today_received": 2,
+  "today_todos": 2,
   "recent": [
+    {
+      "at": "2026-12-17T13:28:04+08:00",
+      "verdict": "todo",
+      "verdict_label": "已生成待办",
+      "title": "填写查寝签到",
+      "length": 163,
+      "nonce": ""
+    },
     {
       "at": "2026-12-17T13:27:34+08:00",
       "verdict": "todo",
@@ -76,14 +84,6 @@
       "verdict_label": "判断为无需行动",
       "title": "",
       "length": 478,
-      "nonce": ""
-    },
-    {
-      "at": "2026-12-14T15:55:11+08:00",
-      "verdict": "todo",
-      "verdict_label": "已生成待办",
-      "title": "23点后保持宿舍安静",
-      "length": 243,
       "nonce": ""
     }
   ]
