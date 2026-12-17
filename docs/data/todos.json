@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T18:59:06+08:00",
+  "generated_at": "2026-12-17T18:59:16+08:00",
   "count": 161,
   "todos": [
     {
@@ -1261,6 +1261,21 @@
       "category": "教学运行与管理",
       "published_at": "2026-12-11",
       "status": "done"
+    },
+    {
+      "key": "qq:gmxrfzred",
+      "title": "申请开通蓝桥杯备赛系统",
+      "detail": "蓝桥杯备赛系统免费开放，含9门课程、20个训练题单、1000余道算法题，支持Python、Java、C/C++，可用于校赛和赛前训练模拟。开通申请截止时间为2027年1月15日14:00。通知被截断，全文要回群里看。",
+      "due_at": "2027-01-15T14:00",
+      "priority": "normal",
+      "needs_recommendation": false,
+      "content_hash": "74d63ac471a4f80f",
+      "source": "qq",
+      "source_label": "QQ 群",
+      "url": "",
+      "category": "QQ 群消息",
+      "published_at": "2026-12-17",
+      "status": "open"
     },
     {
       "key": "qq:gmxrakp8s",

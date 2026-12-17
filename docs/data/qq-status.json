@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T18:59:06+08:00",
+  "generated_at": "2026-12-17T18:59:16+08:00",
   "connected": true,
   "total_received": 349,
   "total_todos": 110,
@@ -7,11 +7,11 @@
   "today_todos": 4,
   "recent": [
     {
-      "at": "2026-12-17T18:59:05+08:00",
+      "at": "2026-12-17T18:59:15+08:00",
       "verdict": "todo",
       "verdict_label": "已生成待办",
-      "title": "按需领取华为代金券",
-      "length": 139,
+      "title": "申请开通蓝桥杯备赛系统",
+      "length": 151,
       "nonce": ""
     },
     {
