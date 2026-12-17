@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-17T18:55:08+08:00",
-  "count": 160,
+  "generated_at": "2026-12-17T18:59:06+08:00",
+  "count": 161,
   "todos": [
     {
       "key": "qq:gmv9k1bjq",
@@ -1203,21 +1203,6 @@
       "status": "done"
     },
     {
-      "key": "qq:gmxrakp8j",
-      "title": "报名第18届蓝桥杯个人赛",
-      "detail": "第18届蓝桥杯个人赛报名，含软件赛、电子赛、人工智能赛、专项赛（鸿蒙应用开发），12月18日14:00截止，请尽快完成报名。",
-      "due_at": "2026-12-18T14:00",
-      "priority": "high",
-      "needs_recommendation": false,
-      "content_hash": "f23783695cecc581",
-      "source": "qq",
-      "source_label": "QQ 群",
-      "url": "",
-      "category": "QQ 群消息",
-      "published_at": "2026-12-17",
-      "status": "open"
-    },
-    {
       "key": "qq:gmx66h8bg",
       "title": "报名第18届蓝桥杯个人赛",
       "detail": "第18届蓝桥杯个人赛报名中，参赛组别包括软件赛、电子赛、人工智能赛、鸿蒙应用开发专项赛。报名时间为2026年10月8日10:00至12月18日14:00，请及时完成报名。",
@@ -1411,6 +1396,21 @@
       "category": "资助通知",
       "published_at": "2026-10-23",
       "status": "done"
+    },
+    {
+      "key": "qq:gmxrfzrec",
+      "title": "按需领取华为代金券",
+      "detail": "群内发布了华为代金券邀请链接，有需要的同学可点击链接加入领取，无明确截止时间。",
+      "due_at": null,
+      "priority": "low",
+      "needs_recommendation": false,
+      "content_hash": "19a4bf27aae6d99e",
+      "source": "qq",
+      "source_label": "QQ 群",
+      "url": "",
+      "category": "QQ 群消息",
+      "published_at": "2026-12-17",
+      "status": "open"
     },
     {
       "key": "qq:gmxr4bqtm",

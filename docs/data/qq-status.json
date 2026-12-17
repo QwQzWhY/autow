@@ -1,11 +1,19 @@
 {
-  "generated_at": "2026-12-17T18:55:08+08:00",
+  "generated_at": "2026-12-17T18:59:06+08:00",
   "connected": true,
-  "total_received": 348,
-  "total_todos": 109,
-  "today_received": 4,
-  "today_todos": 3,
+  "total_received": 349,
+  "total_todos": 110,
+  "today_received": 5,
+  "today_todos": 4,
   "recent": [
+    {
+      "at": "2026-12-17T18:59:05+08:00",
+      "verdict": "todo",
+      "verdict_label": "已生成待办",
+      "title": "按需领取华为代金券",
+      "length": 139,
+      "nonce": ""
+    },
     {
       "at": "2026-12-17T18:55:07+08:00",
       "verdict": "todo",
@@ -76,14 +84,6 @@
       "verdict_label": "已生成待办",
       "title": "参加周四下午年级大会",
       "length": 181,
-      "nonce": ""
-    },
-    {
-      "at": "2026-12-15T00:49:46+08:00",
-      "verdict": "dismissed",
-      "verdict_label": "你在看板上删过这条，已跳过",
-      "title": "",
-      "length": 40,
       "nonce": ""
     }
   ]
