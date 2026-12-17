@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-17T08:52:07+08:00",
-  "count": 157,
+  "generated_at": "2026-12-17T13:27:34+08:00",
+  "count": 158,
   "todos": [
     {
       "key": "qq:gmv9k1bjq",
@@ -1261,6 +1261,21 @@
       "category": "教学运行与管理",
       "published_at": "2026-12-11",
       "status": "done"
+    },
+    {
+      "key": "qq:gmxq6535e",
+      "title": "报名到梦空间学长讲座",
+      "detail": "明天的学长讲座视为会议的一部分，尚未在到梦空间报名的同学请尽快报名。",
+      "due_at": null,
+      "priority": "high",
+      "needs_recommendation": false,
+      "content_hash": "e2ed93b01b1f1161",
+      "source": "qq",
+      "source_label": "QQ 群",
+      "url": "",
+      "category": "QQ 群消息",
+      "published_at": "2026-12-17",
+      "status": "open"
     },
     {
       "key": "qq:gmxikcfpi",
