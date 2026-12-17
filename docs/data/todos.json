@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T18:54:48+08:00",
+  "generated_at": "2026-12-17T18:55:08+08:00",
   "count": 160,
   "todos": [
     {
@@ -1276,6 +1276,21 @@
       "category": "教学运行与管理",
       "published_at": "2026-12-11",
       "status": "done"
+    },
+    {
+      "key": "qq:gmxrakp8s",
+      "title": "重新进入腾讯会议",
+      "detail": "会议未按操作正常结束，请重新入会；也可到陇山堂B216现场参会。",
+      "due_at": null,
+      "priority": "high",
+      "needs_recommendation": false,
+      "content_hash": "2ac8fe5a1031cd7c",
+      "source": "qq",
+      "source_label": "QQ 群",
+      "url": "",
+      "category": "QQ 群消息",
+      "published_at": "2026-12-17",
+      "status": "open"
     },
     {
       "key": "qq:gmxq6535e",
