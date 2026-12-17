@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-17T15:01:36+08:00",
-  "count": 159,
+  "generated_at": "2026-12-17T18:54:48+08:00",
+  "count": 160,
   "todos": [
     {
       "key": "qq:gmv9k1bjq",
@@ -1201,6 +1201,21 @@
       "category": "QQ 群消息",
       "published_at": "2026-12-16",
       "status": "done"
+    },
+    {
+      "key": "qq:gmxrakp8j",
+      "title": "报名第18届蓝桥杯个人赛",
+      "detail": "第18届蓝桥杯个人赛报名，含软件赛、电子赛、人工智能赛、专项赛（鸿蒙应用开发），12月18日14:00截止，请尽快完成报名。",
+      "due_at": "2026-12-18T14:00",
+      "priority": "high",
+      "needs_recommendation": false,
+      "content_hash": "f23783695cecc581",
+      "source": "qq",
+      "source_label": "QQ 群",
+      "url": "",
+      "category": "QQ 群消息",
+      "published_at": "2026-12-17",
+      "status": "open"
     },
     {
       "key": "qq:gmx66h8bg",
