@@ -1,29 +1,28 @@
 {
-  "generated_at": "2026-12-19T19:55:36+08:00",
+  "generated_at": "2026-12-20T00:45:26+08:00",
   "extractor": {
     "configured": true,
     "mode": "live",
     "model": "deepseek-chat",
     "base_url_host": "api.deepseek.com",
     "probe": {
-      "ok": true,
-      "carried_over": true
+      "ok": true
     },
-    "attempts": 1,
+    "attempts": 0,
     "failures": 0,
     "config_error": null,
     "ok": true,
     "last_error": "",
     "tokens": {
       "calls": 1,
-      "prompt": 1230,
-      "completion": 58
+      "prompt": 42,
+      "completion": 6
     }
   },
   "sources": {
     "lzu-ai": {
       "listed": 10,
-      "ok": 1,
+      "ok": 0,
       "failed": 0,
       "error": ""
     },
