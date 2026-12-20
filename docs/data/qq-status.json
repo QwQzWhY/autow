@@ -1,11 +1,19 @@
 {
-  "generated_at": "2026-12-21T00:03:47+08:00",
+  "generated_at": "2026-12-21T00:21:29+08:00",
   "connected": true,
-  "total_received": 351,
+  "total_received": 352,
   "total_todos": 110,
-  "today_received": 0,
+  "today_received": 1,
   "today_todos": 0,
   "recent": [
+    {
+      "at": "2026-12-21T00:21:28+08:00",
+      "verdict": "ignored",
+      "verdict_label": "判断为无需行动",
+      "title": "",
+      "length": 119,
+      "nonce": ""
+    },
     {
       "at": "2026-12-20T23:38:29+08:00",
       "verdict": "dismissed",
@@ -76,14 +84,6 @@
       "verdict_label": "已生成待办",
       "title": "确认公共数学答疑课调整后的时间地点",
       "length": 117,
-      "nonce": ""
-    },
-    {
-      "at": "2026-12-16T13:43:01+08:00",
-      "verdict": "dismissed",
-      "verdict_label": "你在看板上删过这条，已跳过",
-      "title": "",
-      "length": 40,
       "nonce": ""
     }
   ]
