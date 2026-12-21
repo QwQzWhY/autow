@@ -1,11 +1,19 @@
 {
-  "generated_at": "2026-12-22T00:28:31+08:00",
+  "generated_at": "2026-12-22T00:31:26+08:00",
   "connected": true,
-  "total_received": 354,
+  "total_received": 355,
   "total_todos": 112,
-  "today_received": 2,
+  "today_received": 3,
   "today_todos": 2,
   "recent": [
+    {
+      "at": "2026-12-22T00:31:26+08:00",
+      "verdict": "dismissed",
+      "verdict_label": "你在看板上删过这条，已跳过",
+      "title": "",
+      "length": 40,
+      "nonce": ""
+    },
     {
       "at": "2026-12-22T00:28:30+08:00",
       "verdict": "todo",
@@ -76,14 +84,6 @@
       "verdict_label": "判断为无需行动",
       "title": "",
       "length": 448,
-      "nonce": ""
-    },
-    {
-      "at": "2026-12-17T13:27:34+08:00",
-      "verdict": "todo",
-      "verdict_label": "已生成待办",
-      "title": "报名到梦空间学长讲座",
-      "length": 77,
       "nonce": ""
     }
   ]
