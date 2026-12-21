@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22T00:28:07+08:00",
+  "generated_at": "2026-12-22T00:28:31+08:00",
   "count": 163,
   "todos": [
     {
@@ -1248,13 +1248,13 @@
       "status": "done"
     },
     {
-      "key": "qq:gmxxada4m",
-      "title": "到415搬柜子",
-      "detail": "今天中午吃完饭即刻到415搬柜子，并处理415的网线。",
-      "due_at": "2026-12-22T12:30",
+      "key": "qq:gmxxhjbfp",
+      "title": "接龙报名参加周六聚餐",
+      "detail": "马俊老师邀请新老同学本周六中午在伊利聚祥苑聚餐，需根据人数订餐。能参加的同学请在12月22日18:00前在群里接龙报名。",
+      "due_at": "2026-12-22T18:00",
       "priority": "high",
       "needs_recommendation": false,
-      "content_hash": "a347933b9f318340",
+      "content_hash": "f56d1006034a1071",
       "source": "qq",
       "source_label": "QQ 群",
       "url": "",
