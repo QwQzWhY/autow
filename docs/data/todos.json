@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-22T00:25:16+08:00",
-  "count": 162,
+  "generated_at": "2026-12-22T00:28:07+08:00",
+  "count": 163,
   "todos": [
     {
       "key": "qq:gmv9k1bjq",
@@ -1248,6 +1248,21 @@
       "status": "done"
     },
     {
+      "key": "qq:gmxxada4m",
+      "title": "到415搬柜子",
+      "detail": "今天中午吃完饭即刻到415搬柜子，并处理415的网线。",
+      "due_at": "2026-12-22T12:30",
+      "priority": "high",
+      "needs_recommendation": false,
+      "content_hash": "a347933b9f318340",
+      "source": "qq",
+      "source_label": "QQ 群",
+      "url": "",
+      "category": "QQ 群消息",
+      "published_at": "2026-12-22",
+      "status": "open"
+    },
+    {
       "key": "qq:gmxxada53",
       "title": "周三中午前补充在线表格信息",
       "detail": "在在线表格中补充个人信息，截止时间为本周三中午12点前。",
@@ -1426,21 +1441,6 @@
       "category": "资助通知",
       "published_at": "2026-10-23",
       "status": "done"
-    },
-    {
-      "key": "qq:gmxxada32",
-      "title": "提交作业时在主题栏注明姓名学号",
-      "detail": "发送作业时请在邮件主题栏备注自己的姓名和学号，方便查收。",
-      "due_at": null,
-      "priority": "normal",
-      "needs_recommendation": false,
-      "content_hash": "02332cc06e5071fb",
-      "source": "qq",
-      "source_label": "QQ 群",
-      "url": "",
-      "category": "QQ 群消息",
-      "published_at": "2026-12-22",
-      "status": "open"
     },
     {
       "key": "qq:gmxr4bqtm",
