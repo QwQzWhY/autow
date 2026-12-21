@@ -1,12 +1,13 @@
 {
-  "generated_at": "2026-12-21T20:48:24+08:00",
+  "generated_at": "2026-12-22T00:25:00+08:00",
   "extractor": {
     "configured": true,
     "mode": "live",
     "model": "deepseek-chat",
     "base_url_host": "api.deepseek.com",
     "probe": {
-      "ok": true
+      "ok": true,
+      "carried_over": true
     },
     "attempts": 1,
     "failures": 0,
@@ -14,9 +15,9 @@
     "ok": true,
     "last_error": "",
     "tokens": {
-      "calls": 2,
-      "prompt": 1425,
-      "completion": 74
+      "calls": 1,
+      "prompt": 630,
+      "completion": 59
     }
   },
   "sources": {
