@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-22T11:10:49+08:00",
-  "count": 163,
+  "generated_at": "2026-12-22T19:12:05+08:00",
+  "count": 164,
   "todos": [
     {
       "key": "qq:gmv9k1bjq",
@@ -1274,6 +1274,21 @@
       "source_label": "QQ 群",
       "url": "",
       "category": "QQ 群消息",
+      "published_at": "2026-12-22",
+      "status": "open"
+    },
+    {
+      "key": "lzu-jwc:342156.html",
+      "title": "完成本学期期末学生评教",
+      "detail": "本学期有课的本科生需在12月30日前登录信息服务门户（my.lzu.edu.cn）的“本科质量监测”或兰州大学APP的“听评课—学生评教”完成匿名评教。",
+      "due_at": "2026-12-30T23:59",
+      "priority": "high",
+      "needs_recommendation": false,
+      "content_hash": "",
+      "source": "lzu-jwc",
+      "source_label": "教务处",
+      "url": "https://jwc.lzu.edu.cn/guizhangzhidu/jiaoxuezhiliangguanli/2026/1222/342156.html",
+      "category": "教学质量管理",
       "published_at": "2026-12-22",
       "status": "open"
     },
