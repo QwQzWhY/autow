@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-23T17:33:56+08:00",
-  "count": 164,
+  "generated_at": "2026-12-23T21:23:09+08:00",
+  "count": 165,
   "todos": [
     {
       "key": "qq:gmv9k1bjq",
@@ -1260,7 +1260,7 @@
       "url": "",
       "category": "QQ 群消息",
       "published_at": "2026-12-22",
-      "status": "open"
+      "status": "done"
     },
     {
       "key": "qq:gmxxada53",
@@ -1290,6 +1290,21 @@
       "url": "https://jwc.lzu.edu.cn/guizhangzhidu/jiaoxuezhiliangguanli/2026/1222/342156.html",
       "category": "教学质量管理",
       "published_at": "2026-12-22",
+      "status": "done"
+    },
+    {
+      "key": "lzu-news:1205665.htm",
+      "title": "办理校外门诊医疗费报销",
+      "detail": "在校参加2026年度兰州市城乡居民医保的全日制学生，可于12月28-29日在榆中校区校医院总值班室、12月30-31日在城关西校区校医院医务科报销2026年1月1日后校外定点医院门诊费。需提前下载填写打印《兰州大学学生门诊费报销申请单》，并带齐转诊记录、发票、病历、处方、检查报告单和身份证复印件。",
+      "due_at": "2026-12-31T17:30",
+      "priority": "normal",
+      "needs_recommendation": false,
+      "content_hash": "",
+      "source": "lzu-news",
+      "source_label": "学校通知",
+      "url": "https://news.lzu.edu.cn/info/1056/1205665.htm",
+      "category": "学校通知",
+      "published_at": "2026-12-23",
       "status": "open"
     },
     {
@@ -1335,7 +1350,7 @@
       "url": "",
       "category": "QQ 群消息",
       "published_at": "2026-12-17",
-      "status": "open"
+      "status": "done"
     },
     {
       "key": "qq:gmxq6535e",
