@@ -1,11 +1,19 @@
 {
-  "generated_at": "2026-12-24T19:20:30+08:00",
+  "generated_at": "2026-12-24T19:20:59+08:00",
   "connected": true,
-  "total_received": 361,
-  "total_todos": 113,
-  "today_received": 2,
-  "today_todos": 1,
+  "total_received": 362,
+  "total_todos": 114,
+  "today_received": 3,
+  "today_todos": 2,
   "recent": [
+    {
+      "at": "2026-12-24T19:20:57+08:00",
+      "verdict": "todo",
+      "verdict_label": "已生成待办",
+      "title": "报名大模型训练寒假全职实践项目",
+      "length": 174,
+      "nonce": ""
+    },
     {
       "at": "2026-12-24T19:20:29+08:00",
       "verdict": "todo",
@@ -76,14 +84,6 @@
       "verdict_label": "已生成待办",
       "title": "周三中午前补充在线表格信息",
       "length": 58,
-      "nonce": ""
-    },
-    {
-      "at": "2026-12-21T00:21:28+08:00",
-      "verdict": "ignored",
-      "verdict_label": "判断为无需行动",
-      "title": "",
-      "length": 119,
       "nonce": ""
     }
   ]
