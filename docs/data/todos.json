@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-24T13:58:33+08:00",
-  "count": 165,
+  "generated_at": "2026-12-24T19:20:30+08:00",
+  "count": 166,
   "todos": [
     {
       "key": "qq:gmv9k1bjq",
@@ -1471,6 +1471,21 @@
       "category": "资助通知",
       "published_at": "2026-10-23",
       "status": "done"
+    },
+    {
+      "key": "qq:gmy18jdtg",
+      "title": "报名周日师生联谊到梦活动",
+      "detail": "在到梦空间报名本周日师生联谊活动，具体时间地点见群内通知。",
+      "due_at": null,
+      "priority": "normal",
+      "needs_recommendation": false,
+      "content_hash": "25131a0aab7c8ae7",
+      "source": "qq",
+      "source_label": "QQ 群",
+      "url": "",
+      "category": "QQ 群消息",
+      "published_at": "2026-12-24",
+      "status": "open"
     },
     {
       "key": "qq:gmxr4bqtm",

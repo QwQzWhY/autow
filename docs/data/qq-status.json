@@ -1,11 +1,19 @@
 {
-  "generated_at": "2026-12-24T13:58:33+08:00",
+  "generated_at": "2026-12-24T19:20:30+08:00",
   "connected": true,
-  "total_received": 360,
-  "total_todos": 112,
-  "today_received": 1,
-  "today_todos": 0,
+  "total_received": 361,
+  "total_todos": 113,
+  "today_received": 2,
+  "today_todos": 1,
   "recent": [
+    {
+      "at": "2026-12-24T19:20:29+08:00",
+      "verdict": "todo",
+      "verdict_label": "已生成待办",
+      "title": "报名周日师生联谊到梦活动",
+      "length": 282,
+      "nonce": ""
+    },
     {
       "at": "2026-12-24T07:29:34+08:00",
       "verdict": "ignored",
@@ -76,14 +84,6 @@
       "verdict_label": "判断为无需行动",
       "title": "",
       "length": 119,
-      "nonce": ""
-    },
-    {
-      "at": "2026-12-20T23:38:29+08:00",
-      "verdict": "dismissed",
-      "verdict_label": "你在看板上删过这条，已跳过",
-      "title": "",
-      "length": 40,
       "nonce": ""
     }
   ]
