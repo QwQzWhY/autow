@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25T14:23:02+08:00",
+  "generated_at": "2026-12-25T18:30:23+08:00",
   "count": 167,
   "todos": [
     {
@@ -1335,21 +1335,6 @@
       "url": "",
       "category": "QQ 群消息",
       "published_at": "2026-12-17",
-      "status": "open"
-    },
-    {
-      "key": "qq:gmy27nidp",
-      "title": "参加实验室安全教育考试补考",
-      "detail": "人工智能学院2026年度新生实验室安全教育考试补考，面向缺考和不合格的新生。通知中时间信息不完整（仅见“2026年12月24日2…”），具体时间、地点和考试方式请回群里查看完整通知。",
-      "due_at": null,
-      "priority": "high",
-      "needs_recommendation": false,
-      "content_hash": "206877c8612c7872",
-      "source": "qq",
-      "source_label": "QQ 群",
-      "url": "",
-      "category": "QQ 群消息",
-      "published_at": "2026-12-25",
       "status": "open"
     },
     {
