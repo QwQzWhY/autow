@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-25T18:33:56+08:00",
-  "count": 167,
+  "generated_at": "2026-12-25T18:37:35+08:00",
+  "count": 168,
   "todos": [
     {
       "key": "qq:gmv9k1bjq",
@@ -1278,21 +1278,6 @@
       "status": "open"
     },
     {
-      "key": "qq:gmy2un4is",
-      "title": "参加12月27日晚19:00晚会",
-      "detail": "被点名的几位同学须参加本周日（12月27日）晚上19:00的晚会，请合理安排日程。",
-      "due_at": "2026-12-27T19:00",
-      "priority": "high",
-      "needs_recommendation": false,
-      "content_hash": "0923559c7cd14980",
-      "source": "qq",
-      "source_label": "QQ 群",
-      "url": "",
-      "category": "QQ 群消息",
-      "published_at": "2026-12-25",
-      "status": "open"
-    },
-    {
       "key": "lzu-jwc:342156.html",
       "title": "完成本学期期末学生评教",
       "detail": "本学期有课的本科生需在12月30日前登录信息服务门户（my.lzu.edu.cn）的“本科质量监测”或兰州大学APP的“听评课—学生评教”完成匿名评教。",
@@ -1306,6 +1291,21 @@
       "category": "教学质量管理",
       "published_at": "2026-12-22",
       "status": "done"
+    },
+    {
+      "key": "qq:gmy2un4jt",
+      "title": "登录学工系统完成辅导员评议问卷",
+      "detail": "请于2026年12月30日（星期三）前登录学工系统，进入“调查问卷”-“2026年兰州大学本科生辅导员工作学生评议问卷”完成评议。",
+      "due_at": "2026-12-30T23:59",
+      "priority": "normal",
+      "needs_recommendation": false,
+      "content_hash": "6718fe725a8fa61b",
+      "source": "qq",
+      "source_label": "QQ 群",
+      "url": "",
+      "category": "QQ 群消息",
+      "published_at": "2026-12-25",
+      "status": "open"
     },
     {
       "key": "lzu-news:1205665.htm",
