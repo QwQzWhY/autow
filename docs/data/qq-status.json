@@ -1,11 +1,19 @@
 {
-  "generated_at": "2026-12-25T18:30:38+08:00",
+  "generated_at": "2026-12-25T18:33:43+08:00",
   "connected": true,
-  "total_received": 364,
-  "total_todos": 114,
-  "today_received": 2,
-  "today_todos": 0,
+  "total_received": 365,
+  "total_todos": 115,
+  "today_received": 3,
+  "today_todos": 1,
   "recent": [
+    {
+      "at": "2026-12-25T18:33:42+08:00",
+      "verdict": "todo",
+      "verdict_label": "已生成待办",
+      "title": "参加12月27日晚19:00晚会",
+      "length": 95,
+      "nonce": ""
+    },
     {
       "at": "2026-12-25T18:30:37+08:00",
       "verdict": "ignored",
@@ -76,14 +84,6 @@
       "verdict_label": "判断为无需行动",
       "title": "",
       "length": 66,
-      "nonce": ""
-    },
-    {
-      "at": "2026-12-22T00:31:42+08:00",
-      "verdict": "ignored",
-      "verdict_label": "判断为无需行动",
-      "title": "",
-      "length": 156,
       "nonce": ""
     }
   ]
