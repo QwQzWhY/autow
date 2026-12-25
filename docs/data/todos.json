@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25T18:38:03+08:00",
+  "generated_at": "2026-12-25T21:23:18+08:00",
   "count": 167,
   "todos": [
     {
@@ -1291,21 +1291,6 @@
       "category": "教学质量管理",
       "published_at": "2026-12-22",
       "status": "done"
-    },
-    {
-      "key": "qq:gmy2un4jt",
-      "title": "登录学工系统完成辅导员评议问卷",
-      "detail": "请于2026年12月30日（星期三）前登录学工系统，进入“调查问卷”-“2026年兰州大学本科生辅导员工作学生评议问卷”完成评议。",
-      "due_at": "2026-12-30T23:59",
-      "priority": "normal",
-      "needs_recommendation": false,
-      "content_hash": "6718fe725a8fa61b",
-      "source": "qq",
-      "source_label": "QQ 群",
-      "url": "",
-      "category": "QQ 群消息",
-      "published_at": "2026-12-25",
-      "status": "open"
     },
     {
       "key": "lzu-news:1205665.htm",
