@@ -1,11 +1,19 @@
 {
-  "generated_at": "2026-12-26T22:57:28+08:00",
+  "generated_at": "2026-12-26T22:58:52+08:00",
   "connected": true,
-  "total_received": 375,
+  "total_received": 376,
   "total_todos": 118,
-  "today_received": 9,
+  "today_received": 10,
   "today_todos": 4,
   "recent": [
+    {
+      "at": "2026-12-26T22:58:51+08:00",
+      "verdict": "duplicate",
+      "verdict_label": "重复消息，已忽略",
+      "title": "明天8:30到芝兰苑三楼搬东西",
+      "length": 112,
+      "nonce": ""
+    },
     {
       "at": "2026-12-26T22:57:27+08:00",
       "verdict": "todo",
@@ -76,14 +84,6 @@
       "verdict_label": "你在看板上删过这条，已跳过",
       "title": "",
       "length": 40,
-      "nonce": ""
-    },
-    {
-      "at": "2026-12-25T18:38:02+08:00",
-      "verdict": "ignored",
-      "verdict_label": "判断为无需行动",
-      "title": "",
-      "length": 129,
       "nonce": ""
     }
   ]

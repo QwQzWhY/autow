@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26T22:57:28+08:00",
+  "generated_at": "2026-12-26T22:58:52+08:00",
   "count": 171,
   "todos": [
     {
@@ -1279,12 +1279,12 @@
     },
     {
       "key": "qq:gmy4jm8yh",
-      "title": "明早8:30到芝兰苑三楼搬东西",
-      "detail": "明天（12月27日）8:30到芝兰苑三楼集合搬东西，搬运时注意安全。",
+      "title": "明天8:30到芝兰苑三楼搬东西",
+      "detail": "明天（12月27日）8:30准时到芝兰苑三楼集合搬东西，注意搬运安全，不要迟到。",
       "due_at": "2026-12-27T08:30",
       "priority": "high",
       "needs_recommendation": false,
-      "content_hash": "a5ebfd5d799e9f77",
+      "content_hash": "85d6da3b7d6891e7",
       "source": "qq",
       "source_label": "QQ 群",
       "url": "",
