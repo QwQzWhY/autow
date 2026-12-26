@@ -1,11 +1,19 @@
 {
-  "generated_at": "2026-12-26T21:30:49+08:00",
+  "generated_at": "2026-12-26T21:42:55+08:00",
   "connected": true,
-  "total_received": 371,
+  "total_received": 372,
   "total_todos": 116,
-  "today_received": 5,
+  "today_received": 6,
   "today_todos": 2,
   "recent": [
+    {
+      "at": "2026-12-26T21:42:55+08:00",
+      "verdict": "ignored",
+      "verdict_label": "判断为无需行动",
+      "title": "",
+      "length": 64,
+      "nonce": ""
+    },
     {
       "at": "2026-12-26T21:30:48+08:00",
       "verdict": "ignored",
@@ -76,14 +84,6 @@
       "verdict_label": "你在看板上删过这条，已跳过",
       "title": "",
       "length": 40,
-      "nonce": ""
-    },
-    {
-      "at": "2026-12-24T19:20:57+08:00",
-      "verdict": "todo",
-      "verdict_label": "已生成待办",
-      "title": "报名大模型训练寒假全职实践项目",
-      "length": 174,
       "nonce": ""
     }
   ]
