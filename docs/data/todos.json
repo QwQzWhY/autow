@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-26T19:39:47+08:00",
-  "count": 168,
+  "generated_at": "2026-12-26T19:40:03+08:00",
+  "count": 169,
   "todos": [
     {
       "key": "qq:gmv9k1bjq",
@@ -1275,6 +1275,21 @@
       "url": "",
       "category": "QQ 群消息",
       "published_at": "2026-12-22",
+      "status": "open"
+    },
+    {
+      "key": "qq:gmy4cd0bx",
+      "title": "明早八点半到芝兰苑三楼集合",
+      "detail": "明早8:30到芝兰苑三楼集合，参加志愿者活动。",
+      "due_at": "2026-12-27T08:30",
+      "priority": "high",
+      "needs_recommendation": false,
+      "content_hash": "c1338ace052e0955",
+      "source": "qq",
+      "source_label": "QQ 群",
+      "url": "",
+      "category": "QQ 群消息",
+      "published_at": "2026-12-26",
       "status": "open"
     },
     {
