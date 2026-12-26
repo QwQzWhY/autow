@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-26T21:42:55+08:00",
-  "count": 169,
+  "generated_at": "2026-12-26T21:43:43+08:00",
+  "count": 170,
   "todos": [
     {
       "key": "qq:gmv9k1bjq",
@@ -1285,6 +1285,21 @@
       "priority": "high",
       "needs_recommendation": false,
       "content_hash": "c1338ace052e0955",
+      "source": "qq",
+      "source_label": "QQ 群",
+      "url": "",
+      "category": "QQ 群消息",
+      "published_at": "2026-12-26",
+      "status": "open"
+    },
+    {
+      "key": "qq:gmy4gyoj7",
+      "title": "参加本学期最后一次集训队宣讲",
+      "detail": "明天（12月27日）下午16:30至18:10举行本学期最后一次集训队宣讲，请按时参加。消息中未说明具体地点，请回群里查看完整通知。",
+      "due_at": "2026-12-27T16:30",
+      "priority": "high",
+      "needs_recommendation": false,
+      "content_hash": "d9fca56bfff317c2",
       "source": "qq",
       "source_label": "QQ 群",
       "url": "",
