@@ -1,11 +1,19 @@
 {
-  "generated_at": "2026-12-26T23:00:46+08:00",
+  "generated_at": "2026-12-26T23:18:42+08:00",
   "connected": true,
-  "total_received": 377,
+  "total_received": 378,
   "total_todos": 118,
-  "today_received": 11,
+  "today_received": 12,
   "today_todos": 4,
   "recent": [
+    {
+      "at": "2026-12-26T23:18:42+08:00",
+      "verdict": "ignored",
+      "verdict_label": "判断为无需行动",
+      "title": "",
+      "length": 53,
+      "nonce": ""
+    },
     {
       "at": "2026-12-26T23:00:45+08:00",
       "verdict": "ignored",
@@ -76,14 +84,6 @@
       "verdict_label": "已生成待办",
       "title": "明早八点半到芝兰苑三楼集合",
       "length": 47,
-      "nonce": ""
-    },
-    {
-      "at": "2026-12-26T19:05:38+08:00",
-      "verdict": "todo",
-      "verdict_label": "已生成待办",
-      "title": "报名去芝兰苑帮忙",
-      "length": 81,
       "nonce": ""
     }
   ]
