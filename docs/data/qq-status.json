@@ -1,11 +1,19 @@
 {
-  "generated_at": "2026-12-26T14:22:49+08:00",
+  "generated_at": "2026-12-26T19:05:39+08:00",
   "connected": true,
-  "total_received": 367,
-  "total_todos": 114,
-  "today_received": 1,
-  "today_todos": 0,
+  "total_received": 368,
+  "total_todos": 115,
+  "today_received": 2,
+  "today_todos": 1,
   "recent": [
+    {
+      "at": "2026-12-26T19:05:38+08:00",
+      "verdict": "todo",
+      "verdict_label": "已生成待办",
+      "title": "报名去芝兰苑帮忙",
+      "length": 81,
+      "nonce": ""
+    },
     {
       "at": "2026-12-26T14:22:49+08:00",
       "verdict": "dismissed",
@@ -76,14 +84,6 @@
       "verdict_label": "判断为无需行动",
       "title": "",
       "length": 53,
-      "nonce": ""
-    },
-    {
-      "at": "2026-12-23T13:24:23+08:00",
-      "verdict": "ignored",
-      "verdict_label": "判断为无需行动",
-      "title": "",
-      "length": 287,
       "nonce": ""
     }
   ]

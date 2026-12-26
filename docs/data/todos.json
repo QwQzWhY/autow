@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-26T14:22:49+08:00",
-  "count": 167,
+  "generated_at": "2026-12-26T19:05:39+08:00",
+  "count": 168,
   "todos": [
     {
       "key": "qq:gmv9k1bjq",
@@ -1471,6 +1471,21 @@
       "category": "资助通知",
       "published_at": "2026-10-23",
       "status": "done"
+    },
+    {
+      "key": "qq:gmy4bc3b9",
+      "title": "报名去芝兰苑帮忙",
+      "detail": "群里招募一位同学去一趟芝兰苑，能去的在群里扣1，提供志愿时长。",
+      "due_at": null,
+      "priority": "normal",
+      "needs_recommendation": false,
+      "content_hash": "fc2bd257457a7094",
+      "source": "qq",
+      "source_label": "QQ 群",
+      "url": "",
+      "category": "QQ 群消息",
+      "published_at": "2026-12-26",
+      "status": "open"
     },
     {
       "key": "qq:gmy1gznj5",
