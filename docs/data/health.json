@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-27T16:29:05+08:00",
+  "generated_at": "2026-12-28T00:01:25+08:00",
   "extractor": {
     "configured": true,
     "mode": "live",
@@ -15,14 +15,14 @@
     "last_error": "",
     "tokens": {
       "calls": 2,
-      "prompt": 1372,
-      "completion": 43
+      "prompt": 1289,
+      "completion": 63
     }
   },
   "sources": {
     "lzu-ai": {
       "listed": 10,
-      "ok": 0,
+      "ok": 1,
       "failed": 0,
       "error": ""
     },
@@ -40,7 +40,7 @@
     },
     "lzu-news": {
       "listed": 20,
-      "ok": 1,
+      "ok": 0,
       "failed": 5,
       "error": ""
     }
