@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-28T15:55:13+08:00",
-  "count": 172,
+  "generated_at": "2026-12-28T15:55:29+08:00",
+  "count": 173,
   "todos": [
     {
       "key": "qq:gmv9k1bjq",
@@ -1516,6 +1516,21 @@
       "category": "资助通知",
       "published_at": "2026-10-23",
       "status": "done"
+    },
+    {
+      "key": "qq:gmy6y7m66",
+      "title": "参加形势与政策课程考试",
+      "detail": "2026年秋季学期“形势与政策”课程考试安排在2026年12月，具体日期和时间通知被截断，全文要回群里看。",
+      "due_at": null,
+      "priority": "normal",
+      "needs_recommendation": false,
+      "content_hash": "477d0ae4267257e7",
+      "source": "qq",
+      "source_label": "QQ 群",
+      "url": "",
+      "category": "QQ 群消息",
+      "published_at": "2026-12-28",
+      "status": "open"
     },
     {
       "key": "qq:gmy5ngywv",
