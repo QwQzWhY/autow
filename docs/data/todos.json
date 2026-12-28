@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-28T15:55:29+08:00",
-  "count": 173,
+  "generated_at": "2026-12-28T16:35:32+08:00",
+  "count": 174,
   "todos": [
     {
       "key": "qq:gmv9k1bjq",
@@ -1275,7 +1275,7 @@
       "url": "",
       "category": "QQ 群消息",
       "published_at": "2026-12-22",
-      "status": "done"
+      "status": "open"
     },
     {
       "key": "qq:gmy4jm8yh",
@@ -1290,7 +1290,7 @@
       "url": "",
       "category": "QQ 群消息",
       "published_at": "2026-12-26",
-      "status": "done"
+      "status": "open"
     },
     {
       "key": "qq:gmy4cd0bx",
@@ -1305,7 +1305,7 @@
       "url": "",
       "category": "QQ 群消息",
       "published_at": "2026-12-26",
-      "status": "done"
+      "status": "open"
     },
     {
       "key": "qq:gmy4gyoj7",
@@ -1320,7 +1320,22 @@
       "url": "",
       "category": "QQ 群消息",
       "published_at": "2026-12-26",
-      "status": "done"
+      "status": "open"
+    },
+    {
+      "key": "qq:gmy70qlzy",
+      "title": "完成辅导员工作学生评议问卷",
+      "detail": "登录学工系统，进入“调查问卷”-“2026年兰州大学本科生辅导员工作学生评议问卷”完成评议，截止时间为2026年12月30日，通知要求今天务必评完。",
+      "due_at": "2026-12-30T23:59",
+      "priority": "high",
+      "needs_recommendation": false,
+      "content_hash": "c9652c086b8d6f85",
+      "source": "qq",
+      "source_label": "QQ 群",
+      "url": "",
+      "category": "QQ 群消息",
+      "published_at": "2026-12-28",
+      "status": "open"
     },
     {
       "key": "lzu-jwc:342156.html",
@@ -1380,7 +1395,7 @@
       "url": "",
       "category": "QQ 群消息",
       "published_at": "2026-12-17",
-      "status": "done"
+      "status": "open"
     },
     {
       "key": "qq:gmxrakp8s",
@@ -1545,7 +1560,7 @@
       "url": "",
       "category": "QQ 群消息",
       "published_at": "2026-12-28",
-      "status": "done"
+      "status": "open"
     },
     {
       "key": "qq:gmy4bc3b9",
@@ -1560,7 +1575,7 @@
       "url": "",
       "category": "QQ 群消息",
       "published_at": "2026-12-26",
-      "status": "done"
+      "status": "open"
     },
     {
       "key": "qq:gmy1gznj5",
@@ -1575,7 +1590,7 @@
       "url": "",
       "category": "QQ 群消息",
       "published_at": "2026-12-24",
-      "status": "done"
+      "status": "open"
     },
     {
       "key": "qq:gmy18jdtg",
@@ -1590,7 +1605,7 @@
       "url": "",
       "category": "QQ 群消息",
       "published_at": "2026-12-24",
-      "status": "done"
+      "status": "open"
     },
     {
       "key": "qq:gmxr4bqtm",
