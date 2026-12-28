@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-28T09:00:23+08:00",
+  "generated_at": "2026-12-28T09:00:54+08:00",
   "connected": true,
   "total_received": 380,
   "total_todos": 119,
@@ -7,11 +7,11 @@
   "today_todos": 1,
   "recent": [
     {
-      "at": "2026-12-28T09:00:21+08:00",
+      "at": "2026-12-28T09:00:52+08:00",
       "verdict": "todo",
       "verdict_label": "已生成待办",
-      "title": "核对形势与政策网络考试名单",
-      "length": 256,
+      "title": "填写期末考试缓考申请统计表",
+      "length": 85,
       "nonce": ""
     },
     {

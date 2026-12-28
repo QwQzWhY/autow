@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-28T09:00:23+08:00",
+  "generated_at": "2026-12-28T09:00:54+08:00",
   "count": 172,
   "todos": [
     {
@@ -1518,13 +1518,13 @@
       "status": "done"
     },
     {
-      "key": "qq:gmy5ngyu1",
-      "title": "核对形势与政策网络考试名单",
-      "detail": "群文件已上传选修《形势与政策》（3）（5）网络考试名单，请仔细核对本人信息，如有不符尽快联系负责老师。考试时间为2026年12月，具体时间通知被截断，全文请回群里查看。",
+      "key": "qq:gmy5ngywv",
+      "title": "填写期末考试缓考申请统计表",
+      "detail": "群内发布了期末考试缓考申请统计表链接，需要申请缓考的同学填写。通知被截断，全文要回群里看，截止时间以群内通知为准。",
       "due_at": null,
       "priority": "normal",
       "needs_recommendation": false,
-      "content_hash": "2036025c6c2a3f5a",
+      "content_hash": "824ca08ff7d502d1",
       "source": "qq",
       "source_label": "QQ 群",
       "url": "",
