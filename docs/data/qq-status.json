@@ -1,11 +1,19 @@
 {
-  "generated_at": "2026-12-28T08:48:10+08:00",
+  "generated_at": "2026-12-28T09:00:23+08:00",
   "connected": true,
-  "total_received": 379,
-  "total_todos": 118,
-  "today_received": 0,
-  "today_todos": 0,
+  "total_received": 380,
+  "total_todos": 119,
+  "today_received": 1,
+  "today_todos": 1,
   "recent": [
+    {
+      "at": "2026-12-28T09:00:21+08:00",
+      "verdict": "todo",
+      "verdict_label": "已生成待办",
+      "title": "核对形势与政策网络考试名单",
+      "length": 256,
+      "nonce": ""
+    },
     {
       "at": "2026-12-26T23:35:45+08:00",
       "verdict": "ignored",
@@ -76,14 +84,6 @@
       "verdict_label": "判断为无需行动",
       "title": "",
       "length": 138,
-      "nonce": ""
-    },
-    {
-      "at": "2026-12-26T19:54:05+08:00",
-      "verdict": "ignored",
-      "verdict_label": "判断为无需行动",
-      "title": "",
-      "length": 103,
       "nonce": ""
     }
   ]
