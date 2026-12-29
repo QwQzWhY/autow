@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29T21:19:18+08:00",
+  "generated_at": "2026-12-29T21:20:36+08:00",
   "count": 174,
   "todos": [
     {
@@ -1321,21 +1321,6 @@
       "category": "QQ 群消息",
       "published_at": "2026-12-26",
       "status": "done"
-    },
-    {
-      "key": "qq:gmy8ouwa1",
-      "title": "下午三点去芝兰苑三楼收拾东西",
-      "detail": "今天（12月29日）下午三点到芝兰苑三楼收拾东西。",
-      "due_at": "2026-12-29T15:00",
-      "priority": "high",
-      "needs_recommendation": false,
-      "content_hash": "7bdae5eefde1db7f",
-      "source": "qq",
-      "source_label": "QQ 群",
-      "url": "",
-      "category": "QQ 群消息",
-      "published_at": "2026-12-29",
-      "status": "open"
     },
     {
       "key": "qq:gmy70qlzy",
