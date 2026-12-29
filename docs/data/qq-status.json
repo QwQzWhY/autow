@@ -1,11 +1,19 @@
 {
-  "generated_at": "2026-12-29T18:38:21+08:00",
+  "generated_at": "2026-12-29T21:19:03+08:00",
   "connected": true,
-  "total_received": 384,
-  "total_todos": 121,
-  "today_received": 0,
-  "today_todos": 0,
+  "total_received": 385,
+  "total_todos": 122,
+  "today_received": 1,
+  "today_todos": 1,
   "recent": [
+    {
+      "at": "2026-12-29T21:19:02+08:00",
+      "verdict": "todo",
+      "verdict_label": "已生成待办",
+      "title": "下午三点去芝兰苑三楼收拾东西",
+      "length": 61,
+      "nonce": ""
+    },
     {
       "at": "2026-12-28T22:37:58+08:00",
       "verdict": "dismissed",
@@ -76,14 +84,6 @@
       "verdict_label": "重复消息，已忽略",
       "title": "明天8:30到芝兰苑三楼搬东西",
       "length": 112,
-      "nonce": ""
-    },
-    {
-      "at": "2026-12-26T22:57:27+08:00",
-      "verdict": "todo",
-      "verdict_label": "已生成待办",
-      "title": "明早8:30到芝兰苑三楼搬东西",
-      "length": 64,
       "nonce": ""
     }
   ]
