@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29T21:19:03+08:00",
+  "generated_at": "2026-12-29T21:19:18+08:00",
   "extractor": {
     "configured": true,
     "mode": "live",
@@ -16,8 +16,8 @@
     "last_error": "",
     "tokens": {
       "calls": 1,
-      "prompt": 631,
-      "completion": 75
+      "prompt": 847,
+      "completion": 37
     }
   },
   "sources": {
