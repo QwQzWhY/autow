@@ -1,11 +1,19 @@
 {
-  "generated_at": "2026-12-30T16:33:20+08:00",
+  "generated_at": "2026-12-30T20:52:46+08:00",
   "connected": true,
-  "total_received": 388,
-  "total_todos": 121,
-  "today_received": 1,
-  "today_todos": 0,
+  "total_received": 389,
+  "total_todos": 122,
+  "today_received": 2,
+  "today_todos": 1,
   "recent": [
+    {
+      "at": "2026-12-30T20:52:45+08:00",
+      "verdict": "todo",
+      "verdict_label": "已生成待办",
+      "title": "查看大学英语iTest机考场次并自备耳机",
+      "length": 208,
+      "nonce": ""
+    },
     {
       "at": "2026-12-30T16:33:20+08:00",
       "verdict": "ignored",
@@ -76,14 +84,6 @@
       "verdict_label": "已生成待办",
       "title": "填写期末考试缓考申请统计表",
       "length": 85,
-      "nonce": ""
-    },
-    {
-      "at": "2026-12-26T23:35:45+08:00",
-      "verdict": "ignored",
-      "verdict_label": "判断为无需行动",
-      "title": "",
-      "length": 65,
       "nonce": ""
     }
   ]
