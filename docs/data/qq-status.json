@@ -1,17 +1,17 @@
 {
-  "generated_at": "2026-12-30T20:52:46+08:00",
+  "generated_at": "2026-12-30T20:53:04+08:00",
   "connected": true,
   "total_received": 389,
-  "total_todos": 122,
+  "total_todos": 121,
   "today_received": 2,
-  "today_todos": 1,
+  "today_todos": 0,
   "recent": [
     {
-      "at": "2026-12-30T20:52:45+08:00",
-      "verdict": "todo",
-      "verdict_label": "已生成待办",
-      "title": "查看大学英语iTest机考场次并自备耳机",
-      "length": 208,
+      "at": "2026-12-30T20:53:03+08:00",
+      "verdict": "ignored",
+      "verdict_label": "判断为无需行动",
+      "title": "",
+      "length": 243,
       "nonce": ""
     },
     {
