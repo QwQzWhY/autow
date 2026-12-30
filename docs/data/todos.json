@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-30T20:53:04+08:00",
+  "generated_at": "2026-12-31T00:23:31+08:00",
   "count": 174,
   "todos": [
     {
@@ -1531,21 +1531,6 @@
       "category": "资助通知",
       "published_at": "2026-10-23",
       "status": "done"
-    },
-    {
-      "key": "qq:gmya3z8dt",
-      "title": "查看大学英语iTest机考场次并自备耳机",
-      "detail": "2026级本科生秋季学期“大学英语”类课程统一采用iTest机考，榆中校区考场在天山堂C区机房。请查看群文件附件确认本人具体场次、地点和时间，并自备普通电脑机箱插孔型耳机（无需调频耳机）。",
-      "due_at": null,
-      "priority": "normal",
-      "needs_recommendation": false,
-      "content_hash": "f498a6009044c425",
-      "source": "qq",
-      "source_label": "QQ 群",
-      "url": "",
-      "category": "QQ 群消息",
-      "published_at": "2026-12-30",
-      "status": "open"
     },
     {
       "key": "qq:gmy6y7m66",
