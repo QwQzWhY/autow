@@ -1,11 +1,19 @@
 {
-  "generated_at": "2026-12-31T22:06:34+08:00",
+  "generated_at": "2026-12-31T22:10:01+08:00",
   "connected": true,
-  "total_received": 391,
+  "total_received": 392,
   "total_todos": 121,
-  "today_received": 2,
+  "today_received": 3,
   "today_todos": 0,
   "recent": [
+    {
+      "at": "2026-12-31T22:10:00+08:00",
+      "verdict": "ignored",
+      "verdict_label": "判断为无需行动",
+      "title": "",
+      "length": 483,
+      "nonce": ""
+    },
     {
       "at": "2026-12-31T22:06:33+08:00",
       "verdict": "ignored",
@@ -76,14 +84,6 @@
       "verdict_label": "判断为无需行动",
       "title": "",
       "length": 149,
-      "nonce": ""
-    },
-    {
-      "at": "2026-12-28T16:35:31+08:00",
-      "verdict": "todo",
-      "verdict_label": "已生成待办",
-      "title": "完成辅导员工作学生评议问卷",
-      "length": 255,
       "nonce": ""
     }
   ]
