@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T23:51:45+08:00",
+  "generated_at": "2027-01-02T00:35:49+08:00",
   "count": 174,
   "todos": [
     {
@@ -1335,7 +1335,7 @@
       "url": "",
       "category": "QQ 群消息",
       "published_at": "2026-12-28",
-      "status": "open"
+      "status": "done"
     },
     {
       "key": "lzu-jwc:342156.html",
@@ -1365,7 +1365,7 @@
       "url": "https://news.lzu.edu.cn/info/1056/1205665.htm",
       "category": "学校通知",
       "published_at": "2026-12-23",
-      "status": "open"
+      "status": "done"
     },
     {
       "key": "lzu-jwc:341714.html",
@@ -1545,7 +1545,7 @@
       "url": "",
       "category": "QQ 群消息",
       "published_at": "2026-12-28",
-      "status": "open"
+      "status": "done"
     },
     {
       "key": "qq:gmy5ngywv",
